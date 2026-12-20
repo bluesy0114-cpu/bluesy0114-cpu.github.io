@@ -1182,7 +1182,7 @@ window.SITE_CONFIG = {
   form: {
     url: "https://docs.google.com/forms/d/e/1FAIpQLSdOe4hjDfbF1qScycuQ9vGLuTY1gB-2I0o5AV4Ciq0T1WPQcw/viewform",
     action: "https://docs.google.com/forms/d/e/1FAIpQLSdOe4hjDfbF1qScycuQ9vGLuTY1gB-2I0o5AV4Ciq0T1WPQcw/formResponse",
-    entries: { email: "entry.1119323014" }
+    entries: { email: "entry.1050264066" }
   },
   // 지금까지 출시 알림 신청자 수 (Google Form 응답 수). 응답이 쌓이면 갱신합니다.
   demandCount: 0
@@ -1362,6 +1362,19 @@ function applyProduct(P) {
   window.__OM_PRICE = (P.hero && P.hero.price) || 0;
   window.__OM_NAME = P.nameEn || P.brand || '';
 }
+function omPendingDemand() {
+  try { return JSON.parse(localStorage.getItem('om_demand_pending') || 'null'); } catch (e) { return null; }
+}
+function omApplyPendingDemand() {
+  var p = omPendingDemand();
+  if (!p || typeof p.base !== 'number' || typeof p.inc !== 'number' || p.inc < 1) return;
+  if ((window.SITE_CONFIG.demandCount || 0) >= p.base + p.inc) {
+    try { localStorage.removeItem('om_demand_pending'); } catch (e) {}
+    return;
+  }
+  window.SITE_CONFIG.demandCount = Math.max(window.SITE_CONFIG.demandCount || 0, p.base + p.inc);
+}
+omApplyPendingDemand();
 applyProduct(PRODUCT);
 
 /* 출시 알림 신청자 수가 바뀌면 안내 문구를 다시 그립니다. 예: refreshDemandNow(12) */
@@ -1579,6 +1592,11 @@ var OM = (function () {
     var f = (window.SITE_CONFIG && window.SITE_CONFIG.form) || {};
     if (f.action && f.entries && f.entries.email) {
       postToGoogleForm(email);
+      var pd = omPendingDemand();
+      if (!pd || typeof pd.base !== 'number') pd = { base: window.SITE_CONFIG.demandCount || 0, inc: 0 };
+      pd.inc = (pd.inc || 0) + 1;
+      try { localStorage.setItem('om_demand_pending', JSON.stringify(pd)); } catch (e) {}
+      refreshDemandNow(Math.max(window.SITE_CONFIG.demandCount || 0, pd.base + pd.inc));
       OM.track('notify_submit', { method: 'google_form' });
       stepForm.hidden = true;
       stepDone.hidden = false;
