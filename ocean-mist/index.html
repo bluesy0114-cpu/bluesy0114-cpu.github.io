@@ -1363,13 +1363,13 @@ function applyProduct(P) {
   window.__OM_NAME = P.nameEn || P.brand || '';
 }
 function omPendingDemand() {
-  try { return JSON.parse(localStorage.getItem('om_demand_pending') || 'null'); } catch (e) { return null; }
+  try { return JSON.parse(localStorage.getItem('om_demand_pending_v2') || 'null'); } catch (e) { return null; }
 }
 function omApplyPendingDemand() {
   var p = omPendingDemand();
   if (!p || typeof p.base !== 'number' || typeof p.inc !== 'number' || p.inc < 1) return;
   if ((window.SITE_CONFIG.demandCount || 0) >= p.base + p.inc) {
-    try { localStorage.removeItem('om_demand_pending'); } catch (e) {}
+    try { localStorage.removeItem('om_demand_pending_v2'); } catch (e) {}
     return;
   }
   window.SITE_CONFIG.demandCount = Math.max(window.SITE_CONFIG.demandCount || 0, p.base + p.inc);
@@ -1595,7 +1595,7 @@ var OM = (function () {
       var pd = omPendingDemand();
       if (!pd || typeof pd.base !== 'number') pd = { base: window.SITE_CONFIG.demandCount || 0, inc: 0 };
       pd.inc = (pd.inc || 0) + 1;
-      try { localStorage.setItem('om_demand_pending', JSON.stringify(pd)); } catch (e) {}
+      try { localStorage.setItem('om_demand_pending_v2', JSON.stringify(pd)); } catch (e) {}
       refreshDemandNow(Math.max(window.SITE_CONFIG.demandCount || 0, pd.base + pd.inc));
       OM.track('notify_submit', { method: 'google_form' });
       stepForm.hidden = true;
