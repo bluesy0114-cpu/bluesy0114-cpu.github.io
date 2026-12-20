@@ -1,0 +1,1637 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#F5F4EF" />
+<meta name="description" content="OHAENG OBJECTS No.01 Ocean Mist — 책상 위에, 작은 바다 하나. 12×8cm 아크릴 오브제. 현재는 출시 준비 중으로 주문·예약·결제를 받지 않습니다." />
+<title>OHAENG OBJECTS — No.01 Ocean Mist | 책상 위에, 작은 바다 하나.</title>
+<link rel="canonical" href="https://bluesy0114-cpu.github.io/ocean-mist/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="OHAENG OBJECTS" />
+<meta property="og:title" content="OHAENG OBJECTS — No.01 Ocean Mist" />
+<meta property="og:description" content="책상 위에, 작은 바다 하나. 12×8cm 아크릴 오브제. 출시 준비 중 · 사전 알림 신청." />
+<meta property="og:image" content="https://bluesy0114-cpu.github.io/ocean-mist/assets/photos/hero-ocean-mist.jpg" />
+<meta property="og:url" content="https://bluesy0114-cpu.github.io/ocean-mist/" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* =====================================================================
+   1차 디자인 디렉션 (팔레트·서체·여백)
+   배경 #F5F4EF / 잉크 #0D2633 / 미드 #527D8A / 물빛 #B8D4DC / 베이지 #E9E6DE
+   서체 Cormorant Garamond · Noto Serif KR · Pretendard · Inter
+   (Google Fonts + Pretendard CDN 웹폰트 로드 — 로드 실패 시 기기 폰트로 대체)
+   ===================================================================== */
+:root{
+  --bg:#F5F4EF;
+  --ink:#0D2633;
+  --mid:#527D8A;
+  --mid-deep:#335F6C;
+  --water:#B8D4DC;
+  --beige:#E9E6DE;
+  --surface:#FBFAF6;
+  --ink-70:rgba(13,38,51,.72);
+  --ink-55:rgba(13,38,51,.58);
+  --ink-40:rgba(13,38,51,.42);
+  --line:rgba(13,38,51,.12);
+  --line-soft:rgba(13,38,51,.08);
+  --warn:#8A4B34;
+
+  /* 콘셉트 아트웍(오브제) 색 — PRODUCT.theme 으로 교체 */
+  --art-deep:#0D2633;
+  --art-mid:#527D8A;
+  --art-light:#B8D4DC;
+  --art-pale:#E9E6DE;
+
+  --font-display:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --font-serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",Georgia,serif;
+  --font-sans:"Pretendard","Inter","Apple SD Gothic Neo","Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;
+
+  --fs-body:16px;
+  --lh-body:1.72;
+  --fs-h1:clamp(32px,8.8vw,60px);
+  --fs-h2:clamp(25px,5.4vw,40px);
+  --fs-lead:clamp(15px,2.7vw,17.5px);
+  --fs-small:13px;
+  --fs-micro:12px;
+
+  --gutter:24px;
+  --container:1120px;
+  --section-y:clamp(88px,12vw,128px);
+  --radius-sm:8px;
+  --radius-md:14px;
+  --radius-lg:22px;
+  --radius-pill:999px;
+  --shadow-card:0 24px 60px rgba(13,38,51,.14);
+  --shadow-soft:0 12px 30px rgba(13,38,51,.12);
+  --ease-out:cubic-bezier(.22,.61,.36,1);
+}
+@media (min-width:720px){
+  :root{ --gutter:clamp(24px,4vw,48px); }
+}
+
+/* ============================ BASE ============================ */
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+html,body{margin:0;padding:0;}
+html.modal-open,html.modal-open body{overflow:hidden;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--font-sans);
+  font-size:var(--fs-body);
+  line-height:var(--lh-body);
+  letter-spacing:-.01em;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block;}
+[hidden]{display:none !important;}
+a{color:inherit;}
+button,input{font:inherit;}
+button{cursor:pointer;}
+:focus-visible{outline:2px solid var(--mid);outline-offset:3px;border-radius:6px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:10px 16px;z-index:100;}
+.skip:focus{left:12px;top:12px;}
+.wrap{width:100%;max-width:var(--container);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter);}
+
+/* ============================ NOTICE / HEAD ============================ */
+.notice-bar{
+  background:var(--ink);
+  color:rgba(245,244,239,.86);
+  font-size:11.5px;
+  line-height:1.5;
+  letter-spacing:.02em;
+}
+.notice-bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;padding-top:8px;padding-bottom:8px;text-align:center;}
+.notice-bar b{color:var(--bg);font-weight:600;}
+.draft-chip{
+  color:#F2D9A4;
+  border:1px solid rgba(242,217,164,.42);
+  border-radius:var(--radius-pill);
+  padding:1px 9px;
+  font-size:10.5px;
+  letter-spacing:.06em;
+  white-space:nowrap;
+}
+body:not(.draft-on) .draft-chip{display:none;}
+
+.site-head{padding:18px 0 6px;}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.wordmark{display:flex;flex-direction:column;line-height:1.1;text-decoration:none;}
+.wordmark b{font-family:var(--font-display);font-size:20px;letter-spacing:.2em;font-weight:600;color:var(--ink);white-space:nowrap;}
+@media (max-width:479px){
+  .wordmark b{font-size:16.5px;letter-spacing:.15em;}
+  .head-badge{font-size:10.5px;padding:5px 9px;}
+  .draft-more{display:none;}
+}
+.wordmark small{margin-top:5px;font-size:10px;letter-spacing:.26em;color:var(--ink-55);}
+.head-nav{display:none;gap:24px;font-size:12px;letter-spacing:.12em;color:var(--ink-70);text-transform:uppercase;}
+.head-nav a{text-decoration:none;padding:4px 0;border-bottom:1px solid transparent;}
+.head-nav a:hover{border-bottom-color:var(--mid);color:var(--ink);}
+.head-badge{
+  font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--mid-deep);
+  background:rgba(184,212,220,.42);border:1px solid rgba(82,125,138,.28);
+  border-radius:var(--radius-pill);padding:6px 11px;white-space:nowrap;
+}
+@media (min-width:880px){ .head-nav{display:flex;} }
+
+/* ============================ TYPE / SHARED ============================ */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:11.5px;letter-spacing:.2em;font-weight:600;color:var(--mid);
+}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--mid);display:inline-block;}
+.section{padding-top:var(--section-y);padding-bottom:var(--section-y);}
+.section + .section{border-top:1px solid var(--line-soft);}
+.sec-head{max-width:720px;}
+.sec-title{
+  margin:14px 0 14px;
+  font-family:var(--font-serif);
+  font-size:var(--fs-h2);
+  line-height:1.36;
+  letter-spacing:-.03em;
+  font-weight:600;
+  color:var(--ink);
+}
+.sec-lead{margin:0;color:var(--ink-70);font-size:var(--fs-lead);max-width:60ch;line-height:1.78;}
+.fine{margin:10px 0 0;font-size:12.5px;line-height:1.6;color:var(--ink-55);}
+
+/* 버튼 — 호버는 색 반전만 */
+.btn{
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  min-height:58px;padding:12px 24px;
+  border:1px solid var(--ink);border-radius:var(--radius-md);
+  background:var(--ink);color:var(--bg);
+  font-weight:700;font-size:16px;line-height:1.3;letter-spacing:-.01em;text-align:center;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .12s ease;
+}
+.btn small{font-size:11.5px;font-weight:500;letter-spacing:.02em;opacity:.78;}
+.btn:hover{background:var(--bg);color:var(--ink);}
+.btn:active{transform:translateY(1px);}
+.btn-block{width:100%;}
+.btn-ghost{background:transparent;color:var(--ink);}
+.btn-ghost:hover{background:var(--ink);color:var(--bg);}
+
+/* ============================ HERO ============================ */
+.hero{padding-top:clamp(10px,3vw,44px);padding-bottom:clamp(56px,9vw,104px);}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:14px;}
+.hero-head .eyebrow{color:var(--mid);}
+.hero h1{
+  margin:12px 0 12px;
+  font-family:var(--font-serif);
+  font-weight:600;
+  font-size:var(--fs-h1);
+  line-height:1.24;
+  letter-spacing:-.035em;
+  color:var(--ink);
+}
+.hero-sub-en{
+  margin:0 0 6px;
+  font-family:var(--font-display);
+  font-style:italic;
+  font-size:clamp(18px,3.6vw,24px);
+  letter-spacing:.01em;
+  color:var(--mid-deep);
+}
+.hero-sub{margin:0;color:var(--ink-70);font-size:15px;line-height:1.72;max-width:44ch;}
+
+.hero-visual{display:flex;justify-content:center;}
+.hero-art{width:100%;max-width:208px;margin:0;}
+@media (min-width:520px){
+  .hero-art{max-width:260px;}
+}
+.art-canvas{position:relative;width:100%;}
+.concept-tag{
+  position:absolute;left:10px;top:10px;z-index:2;
+  font-size:10.5px;font-weight:600;letter-spacing:.06em;
+  color:var(--ink);background:rgba(245,244,239,.88);
+  border:1px solid rgba(13,38,51,.14);border-radius:var(--radius-pill);
+  padding:4px 10px;backdrop-filter:blur(4px);white-space:nowrap;
+}
+
+/* 아크릴 오브제 콘셉트 아트웍 */
+.slab{
+  position:relative;width:100%;aspect-ratio:4/5;border-radius:20px;overflow:hidden;
+  background:
+    radial-gradient(120% 55% at 18% 0%, rgba(255,255,255,.34), transparent 58%),
+    linear-gradient(178deg, var(--art-deep) 0%, #12364a 20%, #215162 40%, var(--art-mid) 64%, #9CC3CE 86%, var(--art-pale) 100%);
+  box-shadow:0 30px 56px rgba(13,38,51,.24), inset 0 1px 0 rgba(255,255,255,.42), inset 0 -22px 34px rgba(13,38,51,.34);
+  border:1px solid rgba(255,255,255,.38);
+}
+.slab::after{
+  content:"";position:absolute;top:-40%;left:-80%;width:64%;height:180%;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);
+  transform:rotate(18deg);
+  animation:sheen 12s ease-in-out infinite;
+  pointer-events:none;
+}
+@keyframes sheen{0%,100%{left:-80%}50%{left:86%}}
+.pearls{
+  position:absolute;inset:0;z-index:1;opacity:.85;
+  background-image:
+    radial-gradient(circle at 24% 22%, rgba(255,255,255,.85) 0 1.6px, transparent 2.8px),
+    radial-gradient(circle at 62% 16%, rgba(255,255,255,.7) 0 1.2px, transparent 2.4px),
+    radial-gradient(circle at 46% 32%, rgba(255,255,255,.65) 0 1.4px, transparent 2.6px),
+    radial-gradient(circle at 78% 30%, rgba(255,255,255,.6) 0 1.1px, transparent 2.2px),
+    radial-gradient(circle at 34% 44%, rgba(255,255,255,.5) 0 1.1px, transparent 2.2px),
+    radial-gradient(circle at 68% 46%, rgba(255,255,255,.55) 0 1.4px, transparent 2.6px);
+}
+.wave-svg{position:absolute;left:0;bottom:0;width:200%;max-width:none;height:70%;z-index:1;pointer-events:none;}
+.wave-svg.w1{animation:drift 20s linear infinite;}
+.wave-svg.w2{height:56%;animation:drift 14s linear infinite reverse;}
+.wave-svg.w3{height:40%;animation:drift 26s linear infinite;}
+.wave-svg.path{fill:var(--art-light);}
+.wave-svg.w1 path{fill:var(--art-light);opacity:.5;}
+.wave-svg.w2 path{fill:var(--art-mid);opacity:.62;}
+.wave-svg.w3 path{fill:var(--art-deep);opacity:.62;}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-art figcaption{
+  margin-top:10px;text-align:center;font-size:12.5px;letter-spacing:.01em;color:var(--ink-55);
+  width:min(320px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%);
+}
+
+.hero-buy{display:flex;flex-direction:column;gap:12px;}
+.price-cap{display:block;font-size:12px;letter-spacing:.12em;color:var(--ink-55);margin-bottom:2px;}
+.price-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;}
+.price{
+  font-family:var(--font-display);
+  font-size:clamp(32px,8vw,44px);font-weight:700;letter-spacing:-.01em;line-height:1;color:var(--ink);
+}
+.price small{font-family:var(--font-sans);font-size:.42em;font-weight:600;margin-left:2px;letter-spacing:0;}
+.chip{
+  display:inline-flex;align-items:center;white-space:nowrap;
+  font-size:12px;font-weight:600;letter-spacing:.01em;
+  border-radius:var(--radius-pill);padding:5px 11px;
+  background:var(--surface);border:1px solid var(--line);color:var(--ink-70);
+}
+.chip.sea{background:var(--mid-deep);border-color:var(--mid-deep);color:#fff;}
+.hero-buy .btn{width:100%;}
+.cta-notice{
+  display:flex;align-items:flex-start;gap:8px;margin:0;
+  font-size:12.5px;line-height:1.6;color:var(--ink-70);
+}
+.cta-notice::before{
+  content:"";flex:0 0 auto;width:6px;height:6px;margin-top:7px;border-radius:50%;background:var(--mid);
+}
+@media (min-width:960px){
+  .hero-grid{grid-template-columns:1.04fr .96fr;gap:0 56px;align-items:center;}
+  .hero-copy-wrap{display:contents;}
+  .hero{position:relative;}
+  .hero-grid{grid-template-areas:"head visual" "buy visual";}
+  .hero-head{grid-area:head;align-self:end;}
+  .hero-visual{grid-area:visual;align-self:center;}
+  .hero-buy{grid-area:buy;align-self:start;margin-top:26px;}
+  .hero-art{max-width:400px;}
+  .hero-buy .btn{width:auto;min-width:320px;align-self:flex-start;padding-left:32px;padding-right:32px;}
+}
+
+/* ============================ ART FRAMES / SECTIONS ============================ */
+.art-frame{position:relative;margin:0;width:100%;}
+.art-frame .art-canvas{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-card);}
+.art-frame .concept-tag{z-index:3;}
+
+/* THE MOVEMENT */
+.moving-panel{
+  position:relative;width:100%;aspect-ratio:4/5;border-radius:var(--radius-lg);overflow:hidden;
+  background:
+    radial-gradient(110% 60% at 80% 0%, rgba(255,255,255,.28), transparent 60%),
+    linear-gradient(180deg, var(--art-deep) 0%, #16405a 28%, var(--art-mid) 60%, var(--art-light) 90%, var(--art-pale) 100%);
+  box-shadow:var(--shadow-card);
+}
+.moving-panel .wave-svg{height:64%;}
+.light-band{
+  position:absolute;inset:-30% -40%;z-index:1;pointer-events:none;
+  background:linear-gradient(105deg, transparent 36%, rgba(255,255,255,.26) 47%, rgba(255,255,255,.06) 54%, transparent 64%);
+  animation:band 8s ease-in-out infinite alternate;
+}
+@keyframes band{from{transform:translateX(-16%)}to{transform:translateX(16%)}}
+.moving-frame{margin-top:clamp(28px,5vw,44px);}
+.sec-head + .art-frame{margin-top:clamp(28px,5vw,44px);}
+@media (min-width:720px){
+  .moving-panel{aspect-ratio:16/9;}
+}
+
+/* THE OBJECT */
+.object-grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:clamp(28px,5vw,44px);align-items:start;}
+.diagram-frame{background:linear-gradient(180deg,#FBFAF6,var(--beige));border:1px solid var(--line-soft);border-radius:var(--radius-lg);padding:22px 16px 16px;box-shadow:none;}
+.diagram-frame svg{width:100%;max-width:340px;height:auto;margin:0 auto;}
+.diagram-frame .concept-tag{left:14px;top:14px;}
+.spec-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--line);}
+.spec-list li{
+  display:grid;grid-template-columns:76px 1fr;gap:14px;
+  padding:15px 2px;border-bottom:1px solid var(--line);
+  font-size:14.5px;line-height:1.6;
+}
+.spec-list li span:first-child{color:var(--ink-55);font-weight:600;letter-spacing:.02em;}
+.spec-list li span:last-child{color:var(--ink);}
+.caution-box{
+  margin-top:18px;padding:14px 16px;border-radius:var(--radius-md);
+  background:rgba(233,230,222,.7);border:1px solid rgba(13,38,51,.1);
+  font-size:13px;line-height:1.7;color:var(--ink-70);
+}
+.caution-box b{color:var(--ink);font-weight:600;}
+@media (min-width:960px){
+  .object-grid{grid-template-columns:.92fr 1.08fr;gap:48px;align-items:center;}
+}
+
+/* YOUR SPACE */
+.scene{
+  position:relative;width:100%;aspect-ratio:16/10;border-radius:var(--radius-lg);overflow:hidden;
+  background:linear-gradient(180deg,#F8F7F2 0%,#EFECE4 56%,var(--art-pale) 100%);
+  box-shadow:var(--shadow-card);
+}
+.sc-light{position:absolute;top:-24%;left:24%;width:22%;height:150%;transform:rotate(16deg);
+  background:linear-gradient(180deg,rgba(184,212,220,.6),rgba(184,212,220,0) 80%);filter:blur(3px);}
+.sc-desk{position:absolute;left:0;right:0;bottom:0;height:30%;
+  background:linear-gradient(180deg,#DCD6C8,#CEC7B7);border-top:1px solid rgba(13,38,51,.12);}
+.sc-book{position:absolute;border-radius:3px;}
+.sc-book.b1{left:9%;bottom:30%;width:19%;height:4.2%;background:var(--mid);}
+.sc-book.b2{left:11%;bottom:34.2%;width:15%;height:3.8%;background:var(--art-light);}
+.sc-book.b3{left:12.5%;bottom:38%;width:12%;height:3.4%;background:#fff;border:1px solid var(--line);}
+.sc-monitor{position:absolute;right:9%;bottom:30%;width:32%;height:36%;background:var(--art-deep);border-radius:5px;box-shadow:0 12px 26px rgba(13,38,51,.2);}
+.sc-monitor::before{content:"";position:absolute;left:50%;bottom:-9%;width:16%;height:9%;transform:translateX(-50%);background:var(--art-deep);opacity:.85;}
+.sc-monitor::after{content:"";position:absolute;left:50%;bottom:-13%;width:40%;height:4.2%;transform:translateX(-50%);background:var(--art-deep);border-radius:2px;opacity:.85;}
+.sc-slab{
+  position:absolute;left:47%;bottom:30%;width:10.5%;aspect-ratio:4/5;transform:translateX(-50%);
+  border-radius:7px;
+  background:linear-gradient(180deg,var(--art-deep) 0%,var(--art-mid) 58%,var(--art-light) 100%);
+  box-shadow:0 14px 20px rgba(13,38,51,.3), inset 0 1px 0 rgba(255,255,255,.5);
+}
+.sc-slab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:44%;border-radius:0 0 7px 7px;
+  background:linear-gradient(180deg,transparent,rgba(233,230,222,.8));}
+
+/* FIVE ELEMENTS */
+.series{margin-top:clamp(28px,5vw,44px);}
+.series-title{
+  margin:0 0 18px;font-family:var(--font-serif);font-size:clamp(19px,3.3vw,24px);
+  font-weight:600;letter-spacing:-.02em;color:var(--ink);
+}
+.series-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.series-chip{
+  display:flex;flex-direction:column;gap:10px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);
+  padding:16px 14px;
+}
+.swatch{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%, rgba(255,255,255,.55), transparent 48%), linear-gradient(160deg,var(--c1),var(--c2));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 6px 12px rgba(13,38,51,.14);
+}
+.series-chip .s-no{font-family:var(--font-display);font-size:13px;letter-spacing:.1em;color:var(--ink-55);}
+.series-chip .s-name{font-size:14px;font-weight:600;letter-spacing:-.01em;color:var(--ink);}
+.series-chip .s-name b{font-family:var(--font-serif);font-weight:600;margin-right:6px;color:var(--mid-deep);}
+@media (min-width:720px){
+  .series-list{grid-template-columns:repeat(4,1fr);}
+}
+
+/* BEFORE ORDER */
+.notice-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:clamp(28px,5vw,44px);}
+.notice{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);
+  padding:20px 18px 18px;
+}
+.notice .k{
+  display:inline-block;font-size:11px;letter-spacing:.08em;font-weight:700;
+  color:var(--mid-deep);background:rgba(184,212,220,.45);border-radius:6px;padding:3px 8px;
+}
+.notice h3{margin:11px 0 6px;font-size:16px;line-height:1.45;letter-spacing:-.02em;font-weight:700;color:var(--ink);}
+.notice p{margin:0;font-size:13.5px;line-height:1.72;color:var(--ink-70);}
+@media (min-width:720px){
+  .notice-grid{grid-template-columns:1fr 1fr;}
+}
+
+/* FAQ */
+.faq{margin-top:clamp(24px,4vw,36px);border-top:1px solid var(--line);}
+details{border-bottom:1px solid var(--line);}
+summary{
+  list-style:none;cursor:pointer;position:relative;
+  padding:19px 36px 19px 2px;
+  font-size:15.5px;font-weight:600;line-height:1.55;letter-spacing:-.015em;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{
+  content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  font-family:var(--font-display);font-size:24px;font-weight:400;color:var(--mid);line-height:1;
+}
+details[open] summary::after{content:"–";}
+details .a{padding:0 2px 20px;color:var(--ink-70);font-size:14px;line-height:1.8;}
+details .a p{margin:0 0 8px;}
+details .a p:last-child{margin-bottom:0;}
+details .a b{color:var(--ink);font-weight:600;}
+
+/* FOOTER */
+.site-foot{
+  background:var(--ink);color:#DCE6EA;
+  padding:clamp(48px,7vw,76px) 0 calc(136px + env(safe-area-inset-bottom,0px));
+  font-size:13px;line-height:1.75;
+}
+.site-foot h2{font-family:var(--font-serif);font-size:21px;font-weight:600;letter-spacing:-.01em;margin:0 0 10px;color:#fff;}
+.site-foot h3{font-size:13px;font-weight:700;letter-spacing:.04em;color:#fff;margin:28px 0 8px;}
+.site-foot p{margin:0 0 8px;color:#B9C8CF;}
+.site-foot .foot-muted{font-size:12px;color:#8EA3AE;}
+.operator{margin-top:14px;padding:14px 16px;border:1px dashed rgba(255,255,255,.24);border-radius:var(--radius-md);font-size:12.5px;color:#B9C8CF;}
+.operator .placeholder{color:#F2D9A4;}
+.foot-divider{height:1px;background:rgba(255,255,255,.12);margin:28px 0 14px;}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:#8EA3AE;}
+
+/* ============================ STICKY BAR ============================ */
+.sticky-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  background:rgba(245,244,239,.95);
+  border-top:1px solid rgba(13,38,51,.14);
+  backdrop-filter:blur(10px);
+  padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));
+  transform:translateY(110%);visibility:hidden;pointer-events:none;
+  transition:transform .22s ease,visibility .22s ease;
+}
+.sticky-bar.is-visible{transform:translateY(0);visibility:visible;pointer-events:auto;}
+.sticky-inner{display:flex;flex-direction:column;gap:8px;}
+.sticky-info{display:flex;justify-content:space-between;align-items:baseline;gap:10px;}
+.sticky-name{font-size:12px;letter-spacing:.04em;color:var(--ink-70);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;}
+.sticky-price{font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--ink);letter-spacing:-.01em;white-space:nowrap;}
+.sticky-price small{display:none;font-family:var(--font-sans);font-size:10.5px;font-weight:500;color:var(--ink-55);margin-left:6px;letter-spacing:0;}
+.sticky-bar .btn{width:100%;min-height:52px;padding:10px 16px;font-size:15px;flex-direction:row;gap:6px;}
+.sticky-bar .btn small{font-size:11px;}
+@media (min-width:720px){
+  .sticky-price small{display:inline;}
+  .sticky-inner{flex-direction:row;align-items:center;justify-content:space-between;gap:24px;}
+  .sticky-info{flex-direction:column;align-items:flex-start;gap:0;}
+  .sticky-bar .btn{width:auto;min-width:280px;}
+}
+
+/* ============================ MODAL ============================ */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:80;
+  display:flex;align-items:flex-end;justify-content:center;
+  background:rgba(9,24,33,.56);
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+}
+.modal-backdrop[hidden]{display:none;}
+.modal{
+  position:relative;width:100%;max-width:520px;max-height:92vh;overflow:auto;
+  background:var(--bg);color:var(--ink);
+  border-radius:22px 22px 0 0;
+  padding:30px 24px calc(24px + env(safe-area-inset-bottom,0px));
+  box-shadow:0 -24px 60px rgba(0,0,0,.3);
+  animation:sheetup .26s var(--ease-out);
+}
+@keyframes sheetup{from{transform:translateY(28px);opacity:.6}to{transform:translateY(0);opacity:1}}
+.modal-x{
+  position:absolute;right:12px;top:12px;width:38px;height:38px;
+  display:flex;align-items:center;justify-content:center;
+  border:0;border-radius:50%;background:transparent;color:var(--ink-70);font-size:26px;line-height:1;
+}
+.modal-x:hover{background:rgba(13,38,51,.08);color:var(--ink);}
+.modal h3{
+  margin:12px 0 10px;font-family:var(--font-serif);font-size:clamp(21px,4.6vw,25px);
+  font-weight:600;line-height:1.42;letter-spacing:-.025em;padding-right:28px;
+}
+.modal-lead{margin:0 0 14px;font-size:14.5px;line-height:1.75;color:var(--ink-70);}
+.modal-notice{
+  margin:0 0 18px;padding:12px 14px;border-radius:var(--radius-md);
+  background:rgba(233,230,222,.78);border:1px solid rgba(13,38,51,.1);
+  font-size:12.5px;line-height:1.6;font-weight:600;color:var(--ink);
+}
+.field-label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:6px;}
+.field-label .opt{font-weight:500;color:var(--ink-55);}
+.field{
+  display:block;width:100%;min-height:52px;padding:12px 14px;
+  border:1px solid rgba(13,38,51,.22);border-radius:var(--radius-md);
+  background:var(--surface);color:var(--ink);font-size:16px;line-height:1.4;
+}
+.field::placeholder{color:var(--ink-40);}
+.field:focus{outline:2px solid var(--mid);outline-offset:1px;border-color:var(--mid);}
+.field-help{margin:6px 0 0;font-size:12px;line-height:1.55;color:var(--ink-55);}
+.field-error{margin:8px 0 0;font-size:12.5px;line-height:1.55;color:var(--warn);font-weight:600;}
+.field-error[hidden]{display:none;}
+.check{display:flex;align-items:flex-start;gap:9px;margin-top:16px;font-size:13px;font-weight:600;color:var(--ink);cursor:pointer;}
+.check input{width:18px;height:18px;margin-top:2px;accent-color:var(--mid-deep);flex:0 0 auto;}
+.privacy-box{
+  margin:8px 0 16px;padding:11px 12px;border-radius:var(--radius-sm);
+  background:rgba(184,212,220,.24);border:1px solid rgba(82,125,138,.2);
+  font-size:11.5px;line-height:1.62;color:var(--ink-70);
+}
+.modal-fine{margin:10px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink-55);text-align:center;}
+.modal-formlink{margin:10px 0 0;text-align:center;font-size:12.5px;}
+.modal-formlink[hidden]{display:none;}
+.modal-formlink a{color:var(--mid-deep);text-underline-offset:3px;}
+.done-mark{
+  display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;
+  background:rgba(184,212,220,.5);color:var(--mid-deep);font-size:24px;font-weight:700;margin-bottom:4px;
+}
+#modal-step-done[hidden]{display:none;}
+@media (min-width:720px){
+  .modal-backdrop{align-items:center;padding:24px;}
+  .modal{border-radius:22px;padding:36px 36px 30px;}
+}
+
+/* ============================ PHOTO / MEDIA ============================ */
+/* 실사 컷이 있으면 기존 CSS 아트(.slab) 대신 사진을 보여준다.
+   경로가 없거나 로드에 실패하면 .has-photo 를 붙이지 않아 CSS 아트로 폴백된다. */
+.art-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;
+  border:1px solid rgba(255,255,255,.38);
+  box-shadow:0 30px 56px rgba(13,38,51,.24);}
+.art-canvas.has-photo .slab{display:none;}
+
+/* THE MOVEMENT — 영상/스틸 */
+.panel-media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;display:block;}
+.moving-panel.has-media .wave-svg,.moving-panel.has-media .light-band{display:none;}
+.media-caption{margin:12px 0 0;font-size:12px;line-height:1.62;color:var(--ink-55);}
+@media (prefers-reduced-motion:reduce){
+  .movement-video{display:none !important;}
+}
+
+/* YOUR SPACE — 실사 연출 컷 */
+.scene-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;}
+.scene.has-photo .sc-light,.scene.has-photo .sc-desk,.scene.has-photo .sc-book,
+.scene.has-photo .sc-monitor,.scene.has-photo .sc-slab{display:none;}
+
+/* THE DETAIL — 상세 갤러리 (모바일 2열 / 데스크톱 4열) */
+.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(28px,5vw,44px);align-items:start;}
+.detail-card{margin:0;display:flex;flex-direction:column;min-width:0;}
+.detail-media{position:relative;width:100%;aspect-ratio:4/5;border-radius:var(--radius-md);overflow:hidden;background:var(--beige);box-shadow:var(--shadow-soft);}
+.detail-media img{width:100%;height:100%;object-fit:cover;}
+.detail-card.is-wide{grid-column:span 2;}
+.detail-card.is-wide .detail-media{aspect-ratio:16/10;}
+.detail-caption{margin-top:8px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;}
+.detail-tag{align-self:flex-start;font-size:10px;font-weight:700;letter-spacing:.03em;line-height:1.3;
+  padding:3px 7px;border-radius:var(--radius-pill);white-space:nowrap;}
+.detail-tag.is-provider{color:var(--mid-deep);background:rgba(184,212,220,.42);border:1px solid rgba(82,125,138,.26);}
+.detail-tag.is-ai{color:#6B4A20;background:rgba(242,217,164,.42);border:1px solid rgba(160,116,52,.3);}
+.detail-cap{font-size:12.5px;line-height:1.55;color:var(--ink-70);}
+.detail-cap b{display:block;color:var(--ink);font-size:13px;font-weight:600;letter-spacing:-.01em;margin-bottom:1px;}
+.detail-note{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:16px;border-radius:var(--radius-md);
+  background:rgba(233,230,222,.55);border:1px solid var(--line-soft);font-size:12px;line-height:1.62;color:var(--ink-70);}
+.detail-note b{font-size:12.5px;color:var(--ink);font-weight:700;}
+@media (min-width:720px){
+  .detail-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+  .detail-cap{font-size:13px;}
+}
+
+/* ============================ REVEAL / MOTION ============================ */
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);}
+.js .reveal.is-in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation:none !important;transition:none !important;}
+  .js .reveal{opacity:1;transform:none;}
+  .sticky-bar{transition:none;}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- 상단 고지 (첫 화면) -->
+<div class="notice-bar" role="note">
+  <div class="wrap">
+    <span><b>출시 준비 중</b> · 주문·예약·결제를 받지 않습니다</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="wordmark" href="#top" aria-label="OHAENG OBJECTS — 맨 위로">
+      <b data-p="brand">OHAENG OBJECTS</b>
+      <small data-p="brandSub">오행 오브제</small>
+    </a>
+    <nav class="head-nav" aria-label="페이지 목차">
+      <a href="#movement">Movement</a>
+      <a href="#object">Object</a>
+      <a href="#space">Space</a>
+      <a href="#story">Five Elements</a>
+      <a href="#before">안내</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="head-badge">출시 준비 중</span>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-head">
+        <span class="eyebrow" data-p="codeLabel">OHAENG OBJECTS — No.01</span>
+        <h1>
+          <span data-p="hero.titleLine1">책상 위에,</span><br />
+          <span data-p="hero.titleLine2">작은 바다 하나.</span>
+        </h1>
+        <p class="hero-sub-en" data-p="hero.subEn">A small ocean, on your desk.</p>
+        <p class="hero-sub" data-p="hero.subKo">빛이 닿는 각도마다 달라지는 작은 물결. 잠깐 멈춰 바라보는 책상 위의 바다.</p>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="hero-art">
+          <div class="art-canvas">
+            <span class="concept-tag" data-p="hero.conceptLabel">제공사 이미지</span>
+            <img class="art-photo" id="hero-photo" alt="" hidden />
+            <div class="slab" aria-hidden="true">
+              <div class="pearls"></div>
+              <svg class="wave-svg w1" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 118 C50 92 100 144 150 118 C200 92 250 144 300 118 C350 92 400 144 450 118 C500 92 550 144 600 118 C650 92 700 144 750 118 C800 92 850 144 900 118 C950 92 1000 144 1050 118 C1100 92 1150 144 1200 118 L1200 300 L0 300 Z"/></svg>
+              <svg class="wave-svg w2" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 152 C50 122 100 182 150 152 C200 122 250 182 300 152 C350 122 400 182 450 152 C500 122 550 182 600 152 C650 122 700 182 750 152 C800 122 850 182 900 152 C950 122 1000 182 1050 152 C1100 122 1150 182 1200 152 L1200 300 L0 300 Z"/></svg>
+              <svg class="wave-svg w3" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 190 C50 166 100 214 150 190 C200 166 250 214 300 190 C350 166 400 214 450 190 C500 166 550 214 600 190 C650 166 700 214 750 190 C800 166 850 214 900 190 C950 166 1000 214 1050 190 C1100 166 1150 214 1200 190 L1200 300 L0 300 Z"/></svg>
+            </div>
+          </div>
+          <figcaption data-p="hero.caption">12×8cm 아크릴 오브제 · 水 Ocean Mist</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-buy">
+        <div class="price-block">
+          <span class="price-cap" data-p="hero.priceCaption">출시 목표가</span>
+          <div class="price-row">
+            <span class="price"><span data-p="hero.priceFmt">22,900</span><small>원</small></span>
+            <span class="chip sea" data-p="hero.shipping">무료배송</span>
+            <span class="chip" data-p="hero.priceNote"></span>
+          </div>
+        </div>
+        <button class="btn btn-primary js-intent" type="button" data-placement="hero">
+          <span data-p="hero.cta">22,900원에 구매 의사 있어요</span>
+          <small data-p="hero.ctaSub">(결제 없음)</small>
+        </button>
+        <p class="cta-notice"><span data-p="notice">현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. THE MOVEMENT -->
+  <section class="section" id="movement">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="movement.eyebrow">THE MOVEMENT</span>
+        <h2 class="sec-title" data-p="movement.title">아무것도 하지 않는 10초.</h2>
+        <p class="sec-lead" data-p="movement.body">빛이 닿는 각도마다 물결이 다르게 보입니다. 일을 시작하기 전, 잠깐 바라보는 것만으로 책상 위 공기가 달라집니다.</p>
+      </div>
+      <figure class="art-frame moving-frame reveal">
+        <div class="art-canvas">
+          <span class="concept-tag" data-p="movement.conceptLabel">연출 영상 · AI 생성</span>
+          <div class="moving-panel" aria-hidden="true">
+            <video class="panel-media movement-video" id="movement-video" autoplay muted loop playsinline preload="metadata" poster="assets/photos/movement-poster.jpg" hidden></video>
+            <img class="panel-media movement-still" id="movement-still" src="assets/photos/movement-poster.jpg" alt="" hidden />
+            <div class="light-band"></div>
+            <svg class="wave-svg w1" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 118 C50 92 100 144 150 118 C200 92 250 144 300 118 C350 92 400 144 450 118 C500 92 550 144 600 118 C650 92 700 144 750 118 C800 92 850 144 900 118 C950 92 1000 144 1050 118 C1100 92 1150 144 1200 118 L1200 300 L0 300 Z"/></svg>
+            <svg class="wave-svg w2" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 152 C50 122 100 182 150 152 C200 122 250 182 300 152 C350 122 400 182 450 152 C500 122 550 182 600 152 C650 122 700 182 750 152 C800 122 850 182 900 152 C950 122 1000 182 1050 152 C1100 122 1150 182 1200 152 L1200 300 L0 300 Z"/></svg>
+            <svg class="wave-svg w3" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 190 C50 166 100 214 150 190 C200 166 250 214 300 190 C350 166 400 214 450 190 C500 166 550 214 600 190 C650 166 700 214 750 190 C800 166 850 214 900 190 C950 166 1000 214 1050 190 C1100 166 1150 214 1200 190 L1200 300 L0 300 Z"/></svg>
+          </div>
+        </div>
+        <figcaption class="media-caption" data-p="movement.caption">제공사 사진을 바탕으로 AI로 만든 연출 영상입니다. 실제 제품은 손으로 가볍게 흔들면 모래가 섞이며 새 물결이 생기고, 가만히 두면 천천히 가라앉습니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 3. THE OBJECT -->
+  <section class="section" id="object">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="object.eyebrow">THE OBJECT</span>
+        <h2 class="sec-title" data-p="object.title">손바닥보다 조금 큰 바다.</h2>
+        <p class="sec-lead" data-p="object.lead">세로형 콘셉트 기준 약 12×8cm. 실제 판매 사양은 최종 샘플 확인 후 확정됩니다.</p>
+      </div>
+
+      <div class="object-grid reveal">
+        <figure class="diagram-frame">
+          <span class="concept-tag" data-p="object.conceptLabel">콘셉트 도면</span>
+          <svg viewBox="0 0 320 318" role="img" aria-label="제품 크기 콘셉트 도면 — 가로 8cm, 세로 12cm">
+            <defs>
+              <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#DCEBEF"/>
+                <stop offset="0.35" stop-color="#B8D4DC"/>
+                <stop offset="0.68" stop-color="#527D8A"/>
+                <stop offset="1" stop-color="#0D2633"/>
+              </linearGradient>
+              <clipPath id="innerClip"><rect x="100" y="46" width="100" height="164" rx="8"/></clipPath>
+            </defs>
+            <ellipse cx="160" cy="240" rx="76" ry="8" fill="#0D2633" opacity="0.10"/>
+            <rect x="88" y="36" width="124" height="184" rx="18" fill="#F5F4EF" stroke="#527D8A" stroke-width="1.6"/>
+            <rect x="94" y="42" width="112" height="172" rx="13" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.9"/>
+            <rect x="100" y="46" width="100" height="164" rx="8" fill="url(#seaGrad)"/>
+            <g clip-path="url(#innerClip)">
+              <path d="M96 146 C112 132 126 154 140 142 C154 130 168 152 184 140 C194 132 202 138 208 134 L208 216 L96 216 Z" fill="#527D8A" opacity="0.75"/>
+              <path d="M96 160 C114 148 128 170 144 158 C158 148 172 168 188 156 C196 150 202 154 208 150 L208 216 L96 216 Z" fill="#F5F4EF" opacity="0.88"/>
+              <path d="M96 174 C112 166 128 182 144 172 C160 162 174 180 190 170 C198 165 204 168 208 166 L208 216 L96 216 Z" fill="#335F6C" opacity="0.85"/>
+              <path d="M96 190 C112 184 128 196 144 188 C160 180 174 196 190 188 C198 184 204 186 208 184 L208 216 L96 216 Z" fill="#0D2633" opacity="0.92"/>
+              <g fill="#ffffff" opacity="0.8">
+                <circle cx="118" cy="118" r="1.6"/><circle cx="140" cy="104" r="1.2"/><circle cx="160" cy="112" r="1.5"/><circle cx="180" cy="98" r="1.1"/><circle cx="128" cy="88" r="1.1"/><circle cx="168" cy="82" r="1.3"/><circle cx="150" cy="128" r="1.2"/><circle cx="190" cy="118" r="1.4"/>
+              </g>
+              <path d="M108 54 C119 46 130 46 140 50" stroke="#ffffff" stroke-width="2.4" opacity="0.7" fill="none" stroke-linecap="round"/>
+            </g>
+            <rect x="100" y="46" width="100" height="164" rx="8" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.5"/>
+            <g stroke="#527D8A" stroke-width="1.3" fill="none">
+              <path d="M88 246 H212"/>
+              <path d="M88 240 V252"/><path d="M212 240 V252"/>
+              <path d="M94 243 L88 246 L94 249"/><path d="M206 243 L212 246 L206 249"/>
+            </g>
+            <rect x="128" y="234" width="44" height="22" rx="6" fill="#F5F4EF"/>
+            <text x="150" y="250" text-anchor="middle" font-size="13" font-weight="700" fill="#0D2633" font-family="Pretendard, Inter, sans-serif" data-p="object.wLabel">8 cm</text>
+            <g stroke="#527D8A" stroke-width="1.3" fill="none">
+              <path d="M246 36 V220"/>
+              <path d="M240 36 H252"/><path d="M240 220 H252"/>
+              <path d="M243 42 L246 36 L249 42"/><path d="M243 214 L246 220 L249 214"/>
+            </g>
+            <rect x="240" y="112" width="46" height="30" rx="6" fill="#F5F4EF"/>
+            <text x="263" y="131" text-anchor="middle" font-size="13" font-weight="700" fill="#0D2633" font-family="Pretendard, Inter, sans-serif" data-p="object.hLabel">12 cm</text>
+            <text x="160" y="290" text-anchor="middle" font-size="11.5" fill="#527D8A" font-family="Pretendard, Inter, sans-serif" data-p="object.note1">세로형 콘셉트 기준 · 약 12 × 8 cm</text>
+            <text x="160" y="308" text-anchor="middle" font-size="10.5" fill="#527D8A" opacity="0.85" font-family="Pretendard, Inter, sans-serif" data-p="object.note2">실제 판매 사양 확정 전 콘셉트 도면</text>
+          </svg>
+        </figure>
+
+        <div class="object-info">
+          <ul class="spec-list" id="spec-list">
+            <li><span>크기</span><span>약 12 × 8 cm (세로형 콘셉트 기준)</span></li>
+            <li><span>소재</span><span>아크릴</span></li>
+            <li><span>구성</span><span>오브제 1개</span></li>
+            <li><span>배송</span><span>무료배송 (출시 후 안내)</span></li>
+          </ul>
+          <p class="fine" data-p="object.caption">실제 색감은 빛과 화면에 따라 다르게 보일 수 있습니다.</p>
+          <div class="caution-box">
+            <b>확인해 주세요.</b> 제품 규격·가격·출시 일정은 최종 샘플 확인 후 변경될 수 있습니다. 위 치수 도면은 콘셉트 도면이며, 제품 사진은 제공사 공개 이미지와 AI 연출 컷입니다. 실물 샘플이 도착하면 직접 촬영한 사진으로 교체합니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-2. THE DETAIL — 실사 상세 갤러리 (PRODUCT.images.detail 로 렌더) -->
+  <section class="section" id="detail">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="detail.eyebrow">THE DETAIL</span>
+        <h2 class="sec-title" data-p="detail.title">가까이서 보면, 결이 다릅니다.</h2>
+        <p class="sec-lead" data-p="detail.lead">투명한 아크릴 패널 안에서 파란 모래와 라메(반짝이) 입자가 천천히 가라앉으며 물결을 만듭니다. 손으로 좌우로 살살 흔들면 다시 섞여 새 풍경이 됩니다.</p>
+      </div>
+      <div class="detail-grid reveal" id="detail-grid"></div>
+    </div>
+  </section>
+
+  <!-- 4-1. YOUR SPACE -->
+  <section class="section" id="space">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="space.eyebrow">YOUR SPACE</span>
+        <h2 class="sec-title" data-p="space.title">책상 위, 침대 옆, 선반 위.</h2>
+        <p class="sec-lead" data-p="space.body">제공사가 공개한 실제 제품 연출 이미지입니다. 빛과 화면에 따라 색감이 다르게 보일 수 있으며, 실물 샘플이 도착하면 직접 촬영한 사진으로 교체합니다.</p>
+      </div>
+      <figure class="art-frame moving-frame reveal">
+        <div class="art-canvas">
+          <span class="concept-tag" data-p="space.conceptLabel">제공사 연출 이미지</span>
+          <div class="scene" id="space-scene">
+            <img class="scene-photo" id="space-photo" alt="" hidden />
+            <div class="sc-light"></div>
+            <div class="sc-desk"></div>
+            <div class="sc-book b1"></div>
+            <div class="sc-book b2"></div>
+            <div class="sc-book b3"></div>
+            <div class="sc-monitor"></div>
+            <div class="sc-slab"></div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4-2. FIVE ELEMENTS -->
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="story.eyebrow">FIVE ELEMENTS</span>
+        <h2 class="sec-title" data-p="story.title">다섯 가지 기운을, 책상 위에.</h2>
+        <p class="sec-lead" data-p="story.body">OHAENG OBJECTS는 사주의 다섯 기운을 작은 오브제로 번역합니다. 운세를 보장하는 물건이 아니라, 부족하다고 느끼는 기운을 매일 눈으로 확인하는 물건입니다. 첫 번째는 물, Ocean Mist입니다.</p>
+      </div>
+
+      <div class="series reveal">
+        <h3 class="series-title" data-p="story.seriesTitle">다음 기운이 오고 있습니다.</h3>
+        <ul class="series-list" id="series-list">
+          <li class="series-chip"><span class="swatch" style="--c1:#7E9B6E;--c2:#4F6B48"></span><span class="s-no">No.02</span><span class="s-name"><b>木</b>Green Grove</span></li>
+          <li class="series-chip"><span class="swatch" style="--c1:#D09A5E;--c2:#9C5F2C"></span><span class="s-no">No.03</span><span class="s-name"><b>火</b>Amber Glow</span></li>
+          <li class="series-chip"><span class="swatch" style="--c1:#B49B7D;--c2:#7C644A"></span><span class="s-no">No.04</span><span class="s-name"><b>土</b>Earth Form</span></li>
+          <li class="series-chip"><span class="swatch" style="--c1:#C3CCD1;--c2:#7F8D95"></span><span class="s-no">No.05</span><span class="s-name"><b>金</b>Silver Still</span></li>
+        </ul>
+        <p class="fine" data-p="story.seriesCaption">시리즈는 순차적으로 공개됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 배송·주문 전 확인 -->
+  <section class="section" id="before">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="beforeOrder.eyebrow">BEFORE YOU ORDER</span>
+        <h2 class="sec-title" data-p="beforeOrder.title">배송·주문 전 확인</h2>
+        <p class="sec-lead" data-p="beforeOrder.lead">확정되지 않은 배송·통관 조건은 표시하지 않습니다. 아래에는 지금 확정된 정보만 담았습니다.</p>
+      </div>
+      <div class="notice-grid reveal" id="notice-grid">
+        <article class="notice">
+          <span class="k">주문·결제</span>
+          <h3>지금은 주문과 결제를 받지 않습니다</h3>
+          <p>현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않으며, 구매 의사 버튼은 클릭 수만 측정합니다.</p>
+        </article>
+        <article class="notice">
+          <span class="k">가격</span>
+          <h3>22,900원은 출시 목표가입니다</h3>
+          <p>무료배송을 포함한 출시 목표가이며 확정 판매가가 아닙니다. 최종 원가와 샘플 확인 후 변경될 수 있습니다.</p>
+        </article>
+        <article class="notice">
+          <span class="k">배송</span>
+          <h3>배송 일정은 아직 확정되지 않았습니다</h3>
+          <p>배송 방법과 배송 기간은 판매 조건이 확정된 뒤 출시 페이지에서 안내합니다.</p>
+        </article>
+        <article class="notice">
+          <span class="k">출시 알림</span>
+          <h3>알림 신청은 선택이며 구매 의무가 없습니다</h3>
+          <p>이메일을 남기시면 출시 소식을 한 번만 보내드립니다. 광고 메일은 보내지 않으며, 신청만으로 구매가 예약되지 않습니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-p="faq.eyebrow">FAQ</span>
+        <h2 class="sec-title" data-p="faq.title">자주 묻는 질문</h2>
+      </div>
+      <div class="faq reveal" id="faq-list">
+        <details open>
+          <summary>지금 구매하거나 예약할 수 있나요?</summary>
+          <div class="a"><p>아니요. 현재는 <b>출시 준비 중</b>으로 주문·예약·결제를 받지 않습니다. 구매 의사 버튼을 누르면 결제 없이 의사만 기록됩니다.</p></div>
+        </details>
+        <details>
+          <summary>22,900원이 최종 판매가인가요?</summary>
+          <div class="a"><p>아닙니다. 22,900원·무료배송은 <b>출시 목표가</b>이며 확정 판매가가 아닙니다. 최종 원가와 샘플 확인 후 달라질 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>언제 출시되나요?</summary>
+          <div class="a"><p>출시 일정은 아직 확정되지 않았습니다. 출시가 확정되면 알림 신청자에게 가장 먼저 안내드립니다.</p></div>
+        </details>
+        <details>
+          <summary>배송은 어떻게 되나요?</summary>
+          <div class="a"><p>배송 방법과 배송 기간은 판매 조건이 확정된 뒤 출시 페이지에서 안내드립니다. 현재로서는 확정된 배송 일정이 없습니다.</p></div>
+        </details>
+        <details>
+          <summary>페이지의 이미지는 실제 제품 사진인가요?</summary>
+          <div class="a"><p>대부분은 실제 제품을 촬영한 <b>제공사 이미지</b>이고, 일부 연출 컷(책상·선물 포장)과 움직임 영상은 제공사 사진을 바탕으로 AI로 만든 <b>연출 컷(AI 생성)</b>입니다. 각 이미지에 라벨로 구분해 표시했습니다.</p><p>제공사 이미지는 일본 판매처 GIFTUU가 공개한 사진이며, 실물 샘플이 도착하면 직접 촬영한 사진으로 교체합니다. 실제 제품은 빛과 화면에 따라 색감이 다르게 보일 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>패널 안의 물결은 물인가요?</summary>
+          <div class="a"><p>아닙니다. 투명한 아크릴 패널 안에 든 <b>파란 모래와 라메(반짝이) 입자</b>가 가라앉고 섞이며 물결처럼 보이는 것입니다. 오래 두면 한쪽으로 가라앉고, 손으로 좌우로 가볍게 흔들면 다시 섞여 새 물결이 됩니다. 제품마다 모양에 차이가 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>출시 알림을 신청하면 어떤 안내가 오나요?</summary>
+          <div class="a"><p>출시 소식과 구매 안내를 <b>한 번만</b> 보내드립니다. 광고 메일은 보내지 않으며, 신청만으로 구매가 예약되거나 구매 의무가 생기지 않습니다. 이메일은 선택입니다.</p></div>
+        </details>
+        <details>
+          <summary>사주에 물이 부족한 사람에게 꼭 필요한가요?</summary>
+          <div class="a"><p>아닙니다. OHAENG OBJECTS는 운세나 효능을 보장하는 물건이 아니라, 부족하다고 느끼는 기운을 매일 눈으로 확인하는 오브제입니다.</p></div>
+        </details>
+        <details>
+          <summary>개인정보는 어떻게 처리하나요?</summary>
+          <div class="a"><p>출시 알림 목적으로만 이메일 주소를 수집하고, 출시 안내 발송 후 90일 또는 삭제 요청 시까지 보관한 뒤 파기합니다. 동의를 거부할 수 있으며, 거부해도 페이지 열람에는 제한이 없습니다.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <h2>출시 준비 중 안내</h2>
+    <p>본 페이지는 출시 준비 중인 상품의 사전 알림 신청 페이지로, 현재 주문과 결제를 받지 않습니다.</p>
+    <p>제품 이미지는 대부분 제공사가 공개한 실제 제품 사진이며, 일부 연출 컷과 움직임 영상은 AI로 생성한 이미지입니다. 각 이미지의 라벨을 확인해 주세요. 실물 샘플 도착 후 직접 촬영한 사진으로 교체합니다.</p>
+    <p>표시된 22,900원은 출시 목표가이며 확정 판매가가 아닙니다. 제품 규격·가격·출시 일정은 최종 샘플 확인 후 변경될 수 있습니다.</p>
+
+    <h3>출시 알림 및 개인정보</h3>
+    <p>수집 목적: Ocean Mist 출시 관련 안내 · 수집 항목: 이메일 주소 · 보유 기간: 출시 안내 발송 후 90일 또는 삭제 요청 시까지 · 동의를 거부할 수 있으며, 거부해도 페이지 열람에는 제한이 없습니다.</p>
+    <p>출시 알림 신청은 구매 예약이나 구매 의무를 발생시키지 않습니다.</p>
+
+    <h3>운영 정보</h3>
+    <div class="operator">
+      운영 주체: OHAENG OBJECTS (출시 준비 중)<br />
+      문의: <a href="https://docs.google.com/forms/d/e/1FAIpQLSdOe4hjDfbF1qScycuQ9vGLuTY1gB-2I0o5AV4Ciq0T1WPQcw/viewform" target="_blank" rel="noopener noreferrer">출시 알림 신청 폼</a> (이메일을 남겨주시면 회신드립니다)<br />
+      본 페이지는 사업자등록 전 출시 준비 단계의 사전 알림 신청 페이지로, 주문·결제를 받지 않습니다. 판매 개시 전 판매자 정보와 거래 조건을 표기합니다.
+    </div>
+
+    <div class="foot-divider"></div>
+    <div class="foot-links">
+      <span>© 2026 OHAENG OBJECTS</span>
+      <span>No.01 Ocean Mist · 水</span>
+      <span>출시 준비 중</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 7. 하단 플로팅 바 (히어로 CTA가 화면에서 사라지면 표시) -->
+<div class="sticky-bar" id="sticky-bar" role="region" aria-label="구매 의사 버튼">
+  <div class="wrap sticky-inner">
+    <div class="sticky-info">
+      <span class="sticky-name">Ocean Mist · 12×8cm 아크릴 오브제</span>
+      <span class="sticky-price">22,900원<small>출시 목표가  · 무료배송</small></span>
+    </div>
+    <button class="btn btn-primary js-intent" type="button" data-placement="sticky">
+      <span data-p="hero.cta">22,900원에 구매 의사 있어요</span>
+      <small data-p="hero.ctaSub">(결제 없음)</small>
+    </button>
+  </div>
+</div>
+
+<!-- 구매 의사 모달 -->
+<div class="modal-backdrop" id="modal-backdrop" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" tabindex="-1">
+    <button class="modal-x" type="button" id="modal-close" aria-label="닫기">×</button>
+
+    <div id="modal-step-form">
+      <span class="eyebrow" data-p="codeLabel">OHAENG OBJECTS — No.01</span>
+      <h3 id="modal-title" data-p="modal.title">구매 의사를 남겨주셔서 감사합니다.</h3>
+      <p id="modal-desc" class="modal-lead" data-p="modal.body">현재 Ocean Mist는 출시 준비 중으로, 주문이나 결제는 진행되지 않습니다. 실제 판매가 확정되면 알림을 받으시겠어요?</p>
+      <p class="modal-notice" data-p="notice">현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다.</p>
+
+      <form id="notify-form" novalidate>
+        <label class="field-label" for="notify-email">이메일 주소 <span class="opt">(선택)</span></label>
+        <input class="field" id="notify-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-help email-error" />
+        <p class="field-help" id="email-help">출시 소식을 한 번만 보내드립니다. 광고 메일은 보내지 않습니다.</p>
+        <p class="field-error" id="email-error" role="alert" hidden></p>
+
+        <label class="check" for="notify-consent">
+          <input type="checkbox" id="notify-consent" />
+          <span>개인정보 수집·이용에 동의합니다 (필수)</span>
+        </label>
+        <p class="privacy-box" id="privacy-box">수집 목적: Ocean Mist 출시 관련 알림 · 수집 항목: 이메일 주소 · 보유 기간: 출시 안내 발송 후 90일 또는 삭제 요청 시까지 · 동의를 거부할 수 있으며, 거부해도 페이지 열람에는 제한이 없습니다.</p>
+        <p class="field-error" id="consent-error" role="alert" hidden></p>
+
+        <button class="btn btn-primary btn-block" type="submit" id="notify-submit">
+          <span data-p="modal.notifyBtn">출시 알림 받기</span>
+        </button>
+        <p class="field-error" id="form-missing" role="status" hidden></p>
+        <p class="modal-fine" data-p="modal.fine">알림 신청은 구매 예약이나 구매 의무를 발생시키지 않습니다.</p>
+        <p class="modal-formlink" id="modal-formlink" hidden><a id="form-link" href="#" target="_blank" rel="noopener noreferrer">구글 폼에서 직접 신청하기 ↗</a></p>
+      </form>
+    </div>
+
+    <div id="modal-step-done" hidden>
+      <span class="done-mark" aria-hidden="true">✓</span>
+      <h3 id="done-title" data-p="modal.doneTitle">신청이 완료됐습니다.</h3>
+      <p class="modal-lead" data-p="modal.doneBody">출시되는 날, 가장 먼저 알려드릴게요.</p>
+      <button class="btn btn-ghost btn-block" type="button" id="done-close">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- 구글 폼 제출용 숨김 폼 (SITE_CONFIG.form.action 설정 시 사용) -->
+<form id="om-post-form" method="post" target="om-post-frame" action="" style="display:none" aria-hidden="true"></form>
+<iframe name="om-post-frame" id="om-post-frame" title="알림 신청 제출" style="display:none" aria-hidden="true"></iframe>
+
+<!--
+  GA4 수동 삽입 템플릿 (SITE_CONFIG.ga4Id 에 "G-XXXXXXXXXX"를 넣으면 아래와 동일한 일을 스크립트가 자동으로 합니다):
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX', { send_page_view: false });
+  </script>
+
+  UTM 예시:
+  ?utm_source=threads&utm_medium=social&utm_campaign=oceanmist_validation
+-->
+
+<script>
+/* =====================================================================
+   1) PRODUCT — 월 1회 상품 교체용 데이터
+   이 객체만 수정하면 페이지의 상품명·카피·가격·스펙·시리즈·FAQ가 바뀝니다.
+   교체 방법은 work/ocean_mist_shop/README_v2.md 참고.
+   ===================================================================== */
+var PRODUCT = {
+  id: "ocean-mist",
+  brand: "OHAENG OBJECTS",
+  brandSub: "오행 오브제",
+  codeLabel: "OHAENG OBJECTS — No.01",
+  nameEn: "Ocean Mist",
+  element: "水",
+  theme: { deep: "#0D2633", mid: "#527D8A", light: "#B8D4DC", pale: "#E9E6DE" },
+  seo: {
+    title: "OHAENG OBJECTS — No.01 Ocean Mist | 책상 위에, 작은 바다 하나.",
+    description: "OHAENG OBJECTS No.01 Ocean Mist — 책상 위에, 작은 바다 하나. 12×8cm 아크릴 오브제. 현재는 출시 준비 중으로 주문·예약·결제를 받지 않습니다."
+  },
+  hero: {
+    titleLine1: "책상 위에,",
+    titleLine2: "작은 바다 하나.",
+    subEn: "A small ocean, on your desk.",
+    subKo: "빛이 닿는 각도마다 달라지는 작은 물결. 잠깐 멈춰 바라보는 책상 위의 바다.",
+    priceCaption: "출시 목표가",
+    price: 22900,
+    shipping: "무료배송",
+    priceNote: "",
+    cta: "22,900원에 구매 의사 있어요",
+    ctaSub: "(결제 없음)",
+    caption: "12×8cm 아크릴 오브제 · 水 Ocean Mist",
+    conceptLabel: "제공사 이미지"
+  },
+  notice: "현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다. 지금까지 {demandNow}명 신청 · 사전 수요 {bepDemand}명 이상이면 판매가 시작됩니다.",
+  /* 손익분기 자동 계산용 — 값을 바꾸면 {bepDemand} 숫자가 자동으로 다시 계산됩니다.
+     사입 총원가(unitCost × initialStock) ÷ 판매가 = 손익분기 판매 수량
+     ÷ 전환율(conversion) = 목표 사전 수요(구매 의사 클릭 수) */
+  economics: {
+    unitCost: 11260,     // 개당 원가: 매입 3,200 + 국제운송·통관 3,000 + 완충포장 800 + 국내택배 3,000 + 수수료 1,260
+    initialStock: 50,    // 50개 테스트 사입
+    conversion: 0.30,    // 구매 의사 클릭 → 실제 구매 전환율(보수적 가정)
+    targetProfit: 0      // 0 = 손익분기(본전). 목표 이익을 넣으면 그만큼 더 모아야 함
+  },
+  movement: {
+    eyebrow: "THE MOVEMENT",
+    title: "아무것도 하지 않는 10초.",
+    body: "빛이 닿는 각도마다 물결이 다르게 보입니다. 일을 시작하기 전, 잠깐 바라보는 것만으로 책상 위 공기가 달라집니다.",
+    conceptLabel: "연출 영상 · AI 생성",
+    caption: "제공사 사진을 바탕으로 AI로 만든 연출 영상입니다. 실제 제품은 손으로 가볍게 흔들면 모래가 섞이며 새 물결이 생기고, 가만히 두면 천천히 가라앉습니다."
+  },
+  object: {
+    eyebrow: "THE OBJECT",
+    title: "손바닥보다 조금 큰 바다.",
+    lead: "세로형 콘셉트 기준 약 12×8cm. 실제 판매 사양은 최종 샘플 확인 후 확정됩니다.",
+    specs: [
+      ["크기", "약 12 × 8 cm (세로형 콘셉트 기준)"],
+      ["소재", "아크릴"],
+      ["구성", "오브제 1개"],
+      ["배송", "무료배송 (출시 후 안내)"]
+    ],
+    caption: "실제 색감은 빛과 화면에 따라 다르게 보일 수 있습니다.",
+    conceptLabel: "콘셉트 도면",
+    wLabel: "8 cm",
+    hLabel: "12 cm",
+    note1: "세로형 콘셉트 기준 · 약 12 × 8 cm",
+    note2: "실제 판매 사양 확정 전 콘셉트 도면"
+  },
+  detail: {
+    eyebrow: "THE DETAIL",
+    title: "가까이서 보면, 결이 다릅니다.",
+    lead: "투명한 아크릴 패널 안에서 파란 모래와 라메(반짝이) 입자가 천천히 가라앉으며 물결을 만듭니다. 손으로 좌우로 살살 흔들면 다시 섞여 새 풍경이 됩니다."
+  },
+  space: {
+    eyebrow: "YOUR SPACE",
+    title: "책상 위, 침대 옆, 선반 위.",
+    body: "제공사가 공개한 실제 제품 연출 이미지입니다. 빛과 화면에 따라 색감이 다르게 보일 수 있으며, 실물 샘플이 도착하면 직접 촬영한 사진으로 교체합니다.",
+    conceptLabel: "제공사 연출 이미지"
+  },
+  story: {
+    eyebrow: "FIVE ELEMENTS",
+    title: "다섯 가지 기운을, 책상 위에.",
+    body: "OHAENG OBJECTS는 사주의 다섯 기운을 작은 오브제로 번역합니다. 운세를 보장하는 물건이 아니라, 부족하다고 느끼는 기운을 매일 눈으로 확인하는 물건입니다. 첫 번째는 물, Ocean Mist입니다.",
+    seriesTitle: "다음 기운이 오고 있습니다.",
+    seriesCaption: "시리즈는 순차적으로 공개됩니다.",
+    series: [
+      { no: "No.02", element: "木", name: "Green Grove", c1: "#7E9B6E", c2: "#4F6B48" },
+      { no: "No.03", element: "火", name: "Amber Glow", c1: "#D09A5E", c2: "#9C5F2C" },
+      { no: "No.04", element: "土", name: "Earth Form", c1: "#B49B7D", c2: "#7C644A" },
+      { no: "No.05", element: "金", name: "Silver Still", c1: "#C3CCD1", c2: "#7F8D95" }
+    ]
+  },
+  beforeOrder: {
+    eyebrow: "BEFORE YOU ORDER",
+    title: "배송·주문 전 확인",
+    lead: "확정되지 않은 배송·통관 조건은 표시하지 않습니다. 아래에는 지금 확정된 정보만 담았습니다.",
+    cards: [
+      { k: "주문·결제", title: "지금은 주문과 결제를 받지 않습니다", body: "현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않으며, 구매 의사 버튼은 클릭 수만 측정합니다." },
+      { k: "가격", title: "22,900원은 출시 목표가입니다", body: "무료배송을 포함한 출시 목표가이며 확정 판매가가 아닙니다. 최종 원가와 샘플 확인 후 변경될 수 있습니다." },
+      { k: "배송", title: "배송 일정은 아직 확정되지 않았습니다", body: "배송 방법과 배송 기간은 판매 조건이 확정된 뒤 출시 페이지에서 안내합니다." },
+      { k: "출시 알림", title: "알림 신청은 선택이며 구매 의무가 없습니다", body: "이메일을 남기시면 출시 소식을 한 번만 보내드립니다. 광고 메일은 보내지 않으며, 신청만으로 구매가 예약되지 않습니다." }
+    ]
+  },
+  faq: {
+    eyebrow: "FAQ",
+    title: "자주 묻는 질문",
+    items: [
+      { q: "지금 구매하거나 예약할 수 있나요?", a: ["아니요. 현재는 <b>출시 준비 중</b>으로 주문·예약·결제를 받지 않습니다. 구매 의사 버튼을 누르면 결제 없이 의사만 기록됩니다."] },
+      { q: "22,900원이 최종 판매가인가요?", a: ["아닙니다. 22,900원·무료배송은 <b>출시 목표가</b>이며 확정 판매가가 아닙니다. 최종 원가와 샘플 확인 후 달라질 수 있습니다."] },
+      { q: "언제 출시되나요?", a: ["출시 일정은 아직 확정되지 않았습니다. 출시가 확정되면 알림 신청자에게 가장 먼저 안내드립니다."] },
+      { q: "배송은 어떻게 되나요?", a: ["배송 방법과 배송 기간은 판매 조건이 확정된 뒤 출시 페이지에서 안내드립니다. 현재로서는 확정된 배송 일정이 없습니다."] },
+      { q: "페이지의 이미지는 실제 제품 사진인가요?", a: ["대부분은 실제 제품을 촬영한 <b>제공사 이미지</b>이고, 일부 연출 컷(책상·선물 포장)과 움직임 영상은 제공사 사진을 바탕으로 AI로 만든 <b>연출 컷(AI 생성)</b>입니다. 각 이미지에 라벨로 구분해 표시했습니다.", "제공사 이미지는 일본 판매처 GIFTUU가 공개한 사진이며, 실물 샘플이 도착하면 직접 촬영한 사진으로 교체합니다. 실제 제품은 빛과 화면에 따라 색감이 다르게 보일 수 있습니다."] },
+      { q: "패널 안의 물결은 물인가요?", a: ["아닙니다. 투명한 아크릴 패널 안에 든 <b>파란 모래와 라메(반짝이) 입자</b>가 가라앉고 섞이며 물결처럼 보이는 것입니다. 오래 두면 한쪽으로 가라앉고, 손으로 좌우로 가볍게 흔들면 다시 섞여 새 물결이 됩니다. 제품마다 모양에 차이가 있습니다."] },
+      { q: "출시 알림을 신청하면 어떤 안내가 오나요?", a: ["출시 소식과 구매 안내를 <b>한 번만</b> 보내드립니다. 광고 메일은 보내지 않으며, 신청만으로 구매가 예약되거나 구매 의무가 생기지 않습니다. 이메일은 선택입니다."] },
+      { q: "사주에 물이 부족한 사람에게 꼭 필요한가요?", a: ["아닙니다. OHAENG OBJECTS는 운세나 효능을 보장하는 물건이 아니라, 부족하다고 느끼는 기운을 매일 눈으로 확인하는 오브제입니다."] },
+      { q: "개인정보는 어떻게 처리하나요?", a: ["출시 알림 목적으로만 이메일 주소를 수집하고, 출시 안내 발송 후 90일 또는 삭제 요청 시까지 보관한 뒤 파기합니다. 동의를 거부할 수 있으며, 거부해도 페이지 열람에는 제한이 없습니다."] },
+      { q: "사전 수요 {bepDemand}명은 어떻게 계산한 숫자인가요?", a: ["출시 목표가 22,900원에서 개당 원가 {unitCost}원(매입·국제운송·통관·완충포장·국내택배·수수료)을 빼면 개당 {margin}원입니다. 50개 사입 총원가 {stockCost}원을 회수하는 손익분기 판매량은 {bepUnits}개, 구매 의사 클릭의 30%가 실제 구매로 이어진다고 보면 사전 수요 {bepDemand}명입니다. 광고·파손·세금은 제외한 숫자입니다."] }
+    ]
+  },
+  images: {
+    hero: {
+      src: "assets/photos/hero-ocean-mist.jpg",
+      alt: "투명한 아크릴 패널 속 파란 바다와 흰 물결 — Ocean Mist 정면"
+    },
+    space: {
+      src: "assets/photos/space-desk.jpg",
+      alt: "책과 차가 놓인 밝은 나무 책상 위에 세워 둔 Ocean Mist"
+    },
+    movement: {
+      video: "assets/photos/movement-ocean-mist.mp4",
+      poster: "assets/photos/movement-poster.jpg",
+      posterAlt: "아크릴 패널 속 흰 물결이 흐르는 모습"
+    },
+    detail: [
+      { src: "assets/photos/detail-05-macro.jpg", wide: true, ai: false, label: "제공사 이미지",
+        title: "파도 같은 흰 결", caption: "빛을 받은 표면에서 미세한 라메 입자가 은은하게 반짝입니다.",
+        alt: "아크릴 패널 모서리 클로즈업 — 파도처럼 번지는 흰 물결과 라메" },
+      { src: "assets/photos/detail-01-foam.jpg", ai: false, label: "제공사 이미지",
+        title: "밝은 물빛", caption: "맑은 빛 아래에서는 하늘빛에 가까운 파랑으로 보입니다.",
+        alt: "밝은 빛 아래 Ocean Mist 정면 — 잔물결 같은 흰 거품과 파란 바다" },
+      { src: "assets/photos/detail-03-lame.jpg", ai: false, label: "제공사 이미지",
+        title: "구리빛 라메", caption: "빛이 닿는 면에 따라 구리빛·금빛 입자가 드러납니다.",
+        alt: "빛을 받은 Ocean Mist — 구리빛 라메 입자가 섞인 물결" },
+      { src: "assets/photos/detail-04-clear.jpg", ai: false, label: "제공사 이미지",
+        title: "가만히 두면", caption: "모래가 한쪽으로 가라앉아 투명한 층이 드러납니다. 다시 흔들면 새 풍경이 됩니다.",
+        alt: "모래가 한쪽으로 가라앉아 투명한 층이 보이는 Ocean Mist" },
+      { src: "assets/photos/detail-06-light.jpg", ai: false, label: "제공사 이미지",
+        title: "각도를 바꾸면", caption: "빛을 받는 방향에 따라 파랑과 반짝임의 정도가 달라집니다.",
+        alt: "손으로 기울여 빛을 받게 한 Ocean Mist — 푸른 바다 배경" },
+      { src: "assets/photos/detail-07-hand.jpg", ai: false, label: "제공사 이미지",
+        title: "손 위에서", caption: "약 12×8cm, 두 손 위에 올려지는 크기입니다.",
+        alt: "두 손으로 받쳐 든 Ocean Mist — 바닷가 배경" },
+      { src: "assets/photos/ai-gift.jpg", ai: true, label: "연출 컷 · AI 생성",
+        title: "선물 포장 연출(예시)", caption: "박스와 리본은 연출용 이미지이며 실제 포장 구성은 확정 전입니다.",
+        alt: "아이보리 선물 박스에 담긴 Ocean Mist — AI 생성 연출 컷" },
+      { src: "assets/photos/ai-desk.jpg", wide: true, ai: true, label: "연출 컷 · AI 생성",
+        title: "책상 위 연출", caption: "받침대는 연출용이며 실제 구성은 오브제 1개입니다.",
+        alt: "스탠드 조명과 노트가 놓인 나무 책상 위에 세워 둔 Ocean Mist — AI 생성 연출 컷" }
+    ],
+    detailNote: {
+      title: "이미지 안내",
+      body: "제공사 이미지 6컷은 일본 판매처 GIFTUU가 공개한 실제 제품 사진입니다. 연출 컷 2컷은 제공사 사진을 바탕으로 AI로 만든 이미지로, 실제 구성·포장과 다를 수 있습니다. 실물 샘플이 도착하면 직접 촬영한 사진으로 교체합니다."
+    }
+  },
+  modal: {
+    title: "구매 의사를 남겨주셔서 감사합니다.",
+    body: "현재 Ocean Mist는 출시 준비 중으로, 주문이나 결제는 진행되지 않습니다. 실제 판매가 확정되면 알림을 받으시겠어요?",
+    notifyBtn: "출시 알림 받기",
+    fine: "알림 신청은 구매 예약이나 구매 의무를 발생시키지 않습니다.",
+    doneTitle: "신청이 완료됐습니다.",
+    doneBody: "출시되는 날, 가장 먼저 알려드릴게요."
+  }
+};
+
+/* =====================================================================
+   2) SITE_CONFIG — 측정(GA4) · 출시 알림 폼 · 초안 표시 설정
+   ===================================================================== */
+window.SITE_CONFIG = {
+  // GA4 측정 ID. 비어 있으면 gtag를 로드하지 않고 콘솔·localStorage에만 기록합니다.
+  ga4Id: "",
+  // true면 상단에 "DRAFT · 내부 검토용" 칩을 표시합니다. 공개 전 false로 변경.
+  draftBanner: false,
+  // 출시 알림 Google Form (bluesy0114@gmail.com Forms 연결 후 채우기)
+  // 예: url: "https://docs.google.com/forms/d/e/XXXX/viewform"
+  //     action: "https://docs.google.com/forms/d/e/XXXX/formResponse"
+  //     entries: { email: "entry.111111111" }
+  form: {
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSdOe4hjDfbF1qScycuQ9vGLuTY1gB-2I0o5AV4Ciq0T1WPQcw/viewform",
+    action: "https://docs.google.com/forms/d/e/1FAIpQLSdOe4hjDfbF1qScycuQ9vGLuTY1gB-2I0o5AV4Ciq0T1WPQcw/formResponse",
+    entries: { email: "entry.1119323014" }
+  },
+  // 지금까지 출시 알림 신청자 수 (Google Form 응답 수). 응답이 쌓이면 갱신합니다.
+  demandCount: 0
+};
+
+/* =====================================================================
+   3) 유틸: 경로 조회 · 상품 데이터 바인딩
+   ===================================================================== */
+function getPath(obj, path) {
+  return path.split('.').reduce(function (o, k) { return (o == null ? undefined : o[k]); }, obj);
+}
+function fmtPrice(n) { return Number(n).toLocaleString('ko-KR'); }
+
+/* 손익분기 사전 수요 자동 계산 */
+function calcBreakeven(P) {
+  var e = P.economics || {};
+  var price = (P.hero && P.hero.price) || 0;
+  var unitCost = Number(e.unitCost) || 0;
+  var stock = Number(e.initialStock) || 0;
+  var conv = Number(e.conversion) || 0.3;
+  var target = Number(e.targetProfit) || 0;
+  var stockCost = unitCost * stock;
+  var bepUnits = price > 0 ? Math.ceil((stockCost + target) / price) : 0;
+  var bepDemand = conv > 0 ? Math.ceil(bepUnits / conv) : 0;
+  return {
+    stockCost: stockCost,
+    unitCost: unitCost,
+    margin: price - unitCost,
+    bepUnits: bepUnits,
+    bepDemand: bepDemand,
+    fullProfit: (price - unitCost) * stock
+  };
+}
+
+function applyProduct(P) {
+  // 손익분기 계산 → 문구 토큰 치환 ({bepDemand}·{bepUnits}·{stockCost}·{unitCost}·{margin})
+  var BEP = calcBreakeven(P);
+  window.__OM_BEP = BEP;
+  var bepTokens = function (s) {
+    if (typeof s !== 'string') return s;
+    return s
+      .replace(/\{bepDemand\}/g, BEP.bepDemand)
+      .replace(/\{bepUnits\}/g, BEP.bepUnits)
+      .replace(/\{stockCost\}/g, fmtPrice(BEP.stockCost))
+      .replace(/\{unitCost\}/g, fmtPrice(BEP.unitCost))
+      .replace(/\{margin\}/g, fmtPrice(BEP.margin))
+      .replace(/\{demandNow\}/g, (window.SITE_CONFIG && typeof window.SITE_CONFIG.demandCount === 'number') ? window.SITE_CONFIG.demandCount : 0);
+  };
+  window.__OM_bepTokens = bepTokens;
+  // 테마 색 → CSS 변수
+  if (P.theme) {
+    var r = document.documentElement.style;
+    r.setProperty('--art-deep', P.theme.deep);
+    r.setProperty('--art-mid', P.theme.mid);
+    r.setProperty('--art-light', P.theme.light);
+    r.setProperty('--art-pale', P.theme.pale);
+  }
+  // 단일 텍스트 바인딩
+  document.querySelectorAll('[data-p]').forEach(function (el) {
+    var path = el.getAttribute('data-p');
+    var v = getPath(P, path);
+    if (path === 'hero.priceFmt') v = fmtPrice(P.hero.price);
+    if (v === undefined || v === null) { console.warn('[PRODUCT] missing path:', path); return; }
+    el.textContent = bepTokens(v);
+  });
+  // 스펙 목록
+  var specList = document.getElementById('spec-list');
+  if (specList && P.object && P.object.specs) {
+    specList.innerHTML = P.object.specs.map(function (row) {
+      return '<li><span>' + row[0] + '</span><span>' + row[1] + '</span></li>';
+    }).join('');
+  }
+  // 시리즈 칩
+  var seriesList = document.getElementById('series-list');
+  if (seriesList && P.story && P.story.series) {
+    seriesList.innerHTML = P.story.series.map(function (s) {
+      return '<li class="series-chip"><span class="swatch" style="--c1:' + s.c1 + ';--c2:' + s.c2 + '"></span>' +
+             '<span class="s-no">' + s.no + '</span><span class="s-name"><b>' + s.element + '</b>' + s.name + '</span></li>';
+    }).join('');
+  }
+  // 주문 전 확인 카드
+  var noticeGrid = document.getElementById('notice-grid');
+  if (noticeGrid && P.beforeOrder && P.beforeOrder.cards) {
+    noticeGrid.innerHTML = P.beforeOrder.cards.map(function (c) {
+      return '<article class="notice"><span class="k">' + c.k + '</span><h3>' + c.title + '</h3><p>' + c.body + '</p></article>';
+    }).join('');
+  }
+  // FAQ
+  var faqList = document.getElementById('faq-list');
+  if (faqList && P.faq && P.faq.items) {
+    faqList.innerHTML = P.faq.items.map(function (it, i) {
+      return '<details' + (i === 0 ? ' open' : '') + '><summary>' + bepTokens(it.q) + '</summary><div class="a">' +
+             (it.a || []).map(function (t) { return '<p>' + bepTokens(t) + '</p>'; }).join('') + '</div></details>';
+    }).join('');
+  }
+  // ---- 이미지·영상 (PRODUCT.images). 없거나 로드 실패하면 기존 CSS 아트로 폴백 ----
+  var IM = P.images || {};
+  var mountPhoto = function (imgId, wrapSel, data) {
+    var img = document.getElementById(imgId);
+    if (!img) return;
+    var wrap = document.querySelector(wrapSel);
+    if (!data || !data.src) return;
+    if (data.alt) img.alt = data.alt;
+    img.onload = function () { img.hidden = false; if (wrap) wrap.classList.add('has-photo'); };
+    img.onerror = function () { img.hidden = true; if (wrap) wrap.classList.remove('has-photo'); };
+    img.src = data.src;
+    if (img.complete && img.naturalWidth > 0) { img.hidden = false; if (wrap) wrap.classList.add('has-photo'); }
+  };
+  mountPhoto('hero-photo', '.hero-art .art-canvas', IM.hero);
+  mountPhoto('space-photo', '#space .scene', IM.space);
+
+  (function mountMovement() {
+    var mv = IM.movement || {};
+    var panel = document.querySelector('#movement .moving-panel');
+    var video = document.getElementById('movement-video');
+    var still = document.getElementById('movement-still');
+    if (!panel || !video || !still || !(mv.video || mv.poster)) return;
+    var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    var isReduce = function () { return !!(mq && mq.matches); };
+    var showStill = function () {
+      video.hidden = true;
+      try { video.pause(); } catch (e) {}
+      if (mv.poster) { still.hidden = false; panel.classList.add('has-media'); }
+      else { panel.classList.remove('has-media'); }
+    };
+    if (mv.poster) {
+      still.alt = mv.posterAlt || '';
+      still.onerror = function () { still.hidden = true; if (video.hidden) panel.classList.remove('has-media'); };
+      still.src = mv.poster;
+    }
+    if (!mv.video || isReduce()) { showStill(); return; } // reduced-motion: 포스터만
+    panel.classList.add('has-media');
+    if (mv.poster) still.hidden = false;
+    video.poster = mv.poster || '';
+    video.muted = true;
+    video.addEventListener('loadeddata', function () {
+      if (isReduce()) { showStill(); return; }
+      still.hidden = true;
+      video.hidden = false;
+      panel.classList.add('has-media');
+      var pr = video.play();
+      if (pr && pr.catch) pr.catch(function () { showStill(); });
+    });
+    video.addEventListener('error', showStill);
+    video.src = mv.video;
+    video.load();
+  })();
+
+  var detailGrid = document.getElementById('detail-grid');
+  if (detailGrid) {
+    var dItems = IM.detail || [];
+    if (!dItems.length) {
+      var dSec = document.getElementById('detail');
+      if (dSec) dSec.hidden = true;
+    } else {
+      var dHtml = dItems.map(function (d) {
+        return '<figure class="detail-card' + (d.wide ? ' is-wide' : '') + '">' +
+          '<div class="detail-media"><img src="' + d.src + '" alt="' + (d.alt || '') + '" loading="lazy" decoding="async" /></div>' +
+          '<figcaption class="detail-caption">' +
+          '<span class="detail-tag ' + (d.ai ? 'is-ai' : 'is-provider') + '">' + (d.label || '') + '</span>' +
+          '<span class="detail-cap">' + (d.title ? '<b>' + d.title + '</b>' : '') + (d.caption || '') + '</span>' +
+          '</figcaption></figure>';
+      }).join('');
+      if (IM.detailNote) {
+        dHtml += '<div class="detail-note"><b>' + IM.detailNote.title + '</b><span>' + IM.detailNote.body + '</span></div>';
+      }
+      detailGrid.innerHTML = dHtml;
+    }
+  }
+
+  // SEO
+  if (P.seo) {
+    if (P.seo.title) document.title = P.seo.title;
+    var md = document.querySelector('meta[name="description"]');
+    if (md && P.seo.description) md.setAttribute('content', P.seo.description);
+  }
+  window.__OM_PRICE = (P.hero && P.hero.price) || 0;
+  window.__OM_NAME = P.nameEn || P.brand || '';
+}
+applyProduct(PRODUCT);
+
+/* 출시 알림 신청자 수가 바뀌면 안내 문구를 다시 그립니다. 예: refreshDemandNow(12) */
+function refreshDemandNow(n) {
+  if (typeof n === 'number') window.SITE_CONFIG.demandCount = n;
+  if (window.__OM_bepTokens) {
+    document.querySelectorAll('[data-p="notice"]').forEach(function (el) {
+      el.textContent = window.__OM_bepTokens(PRODUCT.notice);
+    });
+  }
+}
+
+/* =====================================================================
+   4) 측정: GA4 + UTM + 로컬 이벤트 로그
+   이벤트: page_view / view_item / purchase_intent_click / notify_click / notify_submit
+   ===================================================================== */
+var OM = (function () {
+  var cfg = window.SITE_CONFIG || {};
+  var STORAGE_KEY = 'om_v2_events';
+  var sessionEvents = [];
+  window.OM_EVENTS = sessionEvents;
+
+  function readUtm() {
+    var q = new URLSearchParams(window.location.search);
+    var out = {};
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'gclid'].forEach(function (k) {
+      if (q.get(k)) out[k] = q.get(k);
+    });
+    return out;
+  }
+  var UTM = readUtm();
+
+  // GA4 초기화 (ID가 있을 때만 외부 스크립트 로드)
+  var gaReady = false;
+  if (cfg.ga4Id) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', cfg.ga4Id, { send_page_view: false });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(cfg.ga4Id);
+    document.head.appendChild(s);
+    gaReady = true;
+  }
+
+  function track(name, params) {
+    params = params || {};
+    var merged = {};
+    Object.keys(UTM).forEach(function (k) { merged[k] = UTM[k]; });
+    Object.keys(params).forEach(function (k) { merged[k] = params[k]; });
+    var ev = { name: name, params: merged, ts: new Date().toISOString() };
+    sessionEvents.push(ev);
+    try {
+      var prev = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      prev.push(ev);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(prev.slice(-300)));
+    } catch (e) { /* file:// 등 저장 불가 환경 무시 */ }
+    if (gaReady && typeof window.gtag === 'function') window.gtag('event', name, merged);
+    try { console.info('[OM event]', name, merged); } catch (e) {}
+    return ev;
+  }
+
+  // page_view
+  track('page_view', {
+    page_title: document.title,
+    page_location: window.location.href,
+    page_referrer: document.referrer || '(direct)',
+    item_id: PRODUCT.id,
+    item_name: PRODUCT.brand + ' ' + PRODUCT.codeLabel.replace(PRODUCT.brand + ' ', '')
+  });
+
+  return { track: track, utm: UTM, gaReady: function () { return gaReady; } };
+})();
+
+/* view_item — 상품 상세(THE OBJECT) 영역이 화면에 보이면 1회 기록 */
+(function () {
+  var target = document.getElementById('object');
+  if (!target) return;
+  var sent = false;
+  function fire() {
+    if (sent) return;
+    sent = true;
+    OM.track('view_item', {
+      item_id: PRODUCT.id,
+      item_name: PRODUCT.nameEn,
+      price: window.__OM_PRICE,
+      currency: 'KRW'
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) fire(); });
+    }, { threshold: 0.3 });
+    io.observe(target);
+  } else {
+    setTimeout(fire, 1500);
+  }
+})();
+
+/* =====================================================================
+   5) 모달 · 구매 의사 CTA · 알림 신청
+   ===================================================================== */
+(function () {
+  var backdrop = document.getElementById('modal-backdrop');
+  var modal = document.getElementById('modal');
+  var stepForm = document.getElementById('modal-step-form');
+  var stepDone = document.getElementById('modal-step-done');
+  var closeXt = document.getElementById('modal-close');
+  var doneClose = document.getElementById('done-close');
+  var form = document.getElementById('notify-form');
+  var emailInput = document.getElementById('notify-email');
+  var consent = document.getElementById('notify-consent');
+  var emailError = document.getElementById('email-error');
+  var consentError = document.getElementById('consent-error');
+  var formMissing = document.getElementById('form-missing');
+  var formLinkWrap = document.getElementById('modal-formlink');
+  var formLink = document.getElementById('form-link');
+  var postForm = document.getElementById('om-post-form');
+  var lastFocus = null;
+  var cfgForm = (window.SITE_CONFIG && window.SITE_CONFIG.form) || {};
+
+  if (cfgForm.url) {
+    formLink.href = cfgForm.url;
+    formLinkWrap.hidden = false;
+    formLink.addEventListener('click', function () { OM.track('notify_click', { placement: 'form_link' }); });
+  }
+
+  function clearErrors() {
+    emailError.hidden = true; emailError.textContent = '';
+    consentError.hidden = true; consentError.textContent = '';
+    formMissing.hidden = true; formMissing.textContent = '';
+  }
+  function resetSteps() {
+    stepDone.hidden = true;
+    stepForm.hidden = false;
+    clearErrors();
+  }
+  function openModal(placement) {
+    lastFocus = document.activeElement;
+    resetSteps();
+    backdrop.hidden = false;
+    document.documentElement.classList.add('modal-open');
+    modal.scrollTop = 0;
+    setTimeout(function () { emailInput.focus(); }, 40);
+    OM.track('purchase_intent_click', {
+      placement: placement || 'unknown',
+      price: window.__OM_PRICE,
+      currency: 'KRW',
+      value: window.__OM_PRICE
+    });
+  }
+  function closeModal() {
+    backdrop.hidden = true;
+    document.documentElement.classList.remove('modal-open');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+
+  document.querySelectorAll('.js-intent').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openModal(btn.getAttribute('data-placement') || 'cta');
+    });
+  });
+  closeXt.addEventListener('click', closeModal);
+  doneClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function (e) { if (e.target === backdrop) closeModal(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !backdrop.hidden) closeModal();
+  });
+  // 간단한 포커스 순환 (Tab)
+  modal.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab') return;
+    var f = modal.querySelectorAll('button, input, a[href], [tabindex]:not([tabindex="-1"])');
+    var visible = Array.prototype.filter.call(f, function (el) { return el.offsetParent !== null && !el.disabled; });
+    if (!visible.length) return;
+    var first = visible[0], last = visible[visible.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+
+  function isValidEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); }
+
+  function postToGoogleForm(email) {
+    var f = (window.SITE_CONFIG && window.SITE_CONFIG.form) || {};
+    if (!f.action || !f.entries || !f.entries.email) return false;
+    postForm.action = f.action;
+    postForm.innerHTML = '';
+    var inp = document.createElement('input');
+    inp.type = 'hidden';
+    inp.name = f.entries.email;
+    inp.value = email;
+    postForm.appendChild(inp);
+    postForm.submit();
+    return true;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = emailInput.value.trim();
+    clearErrors();
+    OM.track('notify_click', { placement: 'modal', has_email: email.length > 0 });
+
+    if (!email) {
+      emailError.textContent = '이메일 주소를 입력해 주세요. 알림 신청을 원하지 않으시면 창을 닫으셔도 됩니다.';
+      emailError.hidden = false; emailInput.focus(); return;
+    }
+    if (!isValidEmail(email)) {
+      emailError.textContent = '이메일 주소 형식을 확인해 주세요.';
+      emailError.hidden = false; emailInput.focus(); return;
+    }
+    if (!consent.checked) {
+      consentError.textContent = '개인정보 수집·이용에 동의해 주세요.';
+      consentError.hidden = false; consent.focus(); return;
+    }
+    var f = (window.SITE_CONFIG && window.SITE_CONFIG.form) || {};
+    if (f.action && f.entries && f.entries.email) {
+      postToGoogleForm(email);
+      OM.track('notify_submit', { method: 'google_form' });
+      stepForm.hidden = true;
+      stepDone.hidden = false;
+      doneClose.focus();
+    } else {
+      formMissing.textContent = '알림 신청 폼이 아직 연결되지 않아 지금은 접수되지 않습니다. 폼이 연결되면 이 자리에서 신청할 수 있어요.';
+      formMissing.hidden = false;
+    }
+  });
+})();
+
+/* =====================================================================
+   6) 하단 플로팅 바 — 히어로 CTA가 화면 위로 사라지면 표시
+   ===================================================================== */
+(function () {
+  var sticky = document.getElementById('sticky-bar');
+  var heroCta = document.querySelector('[data-placement="hero"]');
+  if (!sticky || !heroCta) return;
+  if (!('IntersectionObserver' in window)) { sticky.classList.add('is-visible'); return; }
+  var io = new IntersectionObserver(function (entries) {
+    var e = entries[0];
+    sticky.classList.toggle('is-visible', !e.isIntersecting && e.boundingClientRect.top < 0);
+  }, { threshold: 0 });
+  io.observe(heroCta);
+})();
+
+/* =====================================================================
+   7) 스크롤 페이드 (1회) · 초안 칩
+   ===================================================================== */
+(function () {
+  if (window.SITE_CONFIG && window.SITE_CONFIG.draftBanner) document.body.classList.add('draft-on');
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('is-in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
