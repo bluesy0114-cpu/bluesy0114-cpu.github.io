@@ -658,7 +658,7 @@ details .a b{color:var(--ink);font-weight:600;}
           <span data-p="hero.cta">22,900원에 구매 의사 있어요</span>
           <small data-p="hero.ctaSub">(결제 없음)</small>
         </button>
-        <p class="cta-notice"><span data-p="notice">현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다.</span></p>
+        <p class="cta-notice"><span data-p="notice">현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다. 지금까지 {demandNow}명 신청 · 사전 수요 {bepDemand}명 이상이면 판매가 시작됩니다. 판매 개시되면 구매 고객 전원에게 네잎클로버 코팅카드 책갈피를 무료 증정합니다.</span></p>
       </div>
     </div>
   </section>
@@ -946,7 +946,7 @@ details .a b{color:var(--ink);font-weight:600;}
       <span class="eyebrow" data-p="codeLabel">OHAENG OBJECTS — No.01</span>
       <h3 id="modal-title" data-p="modal.title">구매 의사를 남겨주셔서 감사합니다.</h3>
       <p id="modal-desc" class="modal-lead" data-p="modal.body">현재 Ocean Mist는 출시 준비 중으로, 주문이나 결제는 진행되지 않습니다. 실제 판매가 확정되면 알림을 받으시겠어요?</p>
-      <p class="modal-notice" data-p="notice">현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다.</p>
+      <p class="modal-notice" data-p="notice">현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다. 판매 개시되면 구매 고객 전원에게 네잎클로버 코팅카드 책갈피를 무료 증정합니다.</p>
 
       <form id="notify-form" novalidate>
         <label class="field-label" for="notify-email">이메일 주소 <span class="opt">(선택)</span></label>
@@ -1024,13 +1024,13 @@ var PRODUCT = {
     priceCaption: "출시 목표가",
     price: 22900,
     shipping: "무료배송",
-    priceNote: "",
+    priceNote: "🎁 네잎클로버 책갈피 증정",
     cta: "22,900원에 구매 의사 있어요",
     ctaSub: "(결제 없음)",
     caption: "12×8cm 아크릴 오브제 · 水 Ocean Mist",
     conceptLabel: ""
   },
-  notice: "현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다. 지금까지 {demandNow}명 신청 · 사전 수요 {bepDemand}명 이상이면 판매가 시작됩니다.",
+  notice: "현재는 출시 준비 중입니다. 주문·예약·결제는 받지 않습니다. 지금까지 {demandNow}명 신청 · 사전 수요 {bepDemand}명 이상이면 판매가 시작됩니다. 판매 개시되면 구매 고객 전원에게 네잎클로버 코팅카드 책갈피를 무료 증정합니다.",
   /* 손익분기 자동 계산용 — 값을 바꾸면 {bepDemand} 숫자가 자동으로 다시 계산됩니다.
      사입 총원가(unitCost × initialStock) ÷ 판매가 = 손익분기 판매 수량
      ÷ 전환율(conversion) = 목표 사전 수요(구매 의사 클릭 수) */
@@ -1111,6 +1111,7 @@ var PRODUCT = {
       { q: "배송은 어떻게 되나요?", a: ["배송 방법과 배송 기간은 판매 조건이 확정된 뒤 출시 페이지에서 안내드립니다. 현재로서는 확정된 배송 일정이 없습니다."] },
       { q: "패널 안의 물결은 물인가요?", a: ["아닙니다. 투명한 아크릴 패널 안에 든 <b>파란 모래와 라메(반짝이) 입자</b>가 가라앉고 섞이며 물결처럼 보이는 것입니다. 오래 두면 한쪽으로 가라앉고, 손으로 좌우로 가볍게 흔들면 다시 섞여 새 물결이 됩니다. 제품마다 모양에 차이가 있습니다."] },
       { q: "출시 알림을 신청하면 어떤 안내가 오나요?", a: ["출시 소식과 구매 안내를 <b>한 번만</b> 보내드립니다. 광고 메일은 보내지 않으며, 신청만으로 구매가 예약되거나 구매 의무가 생기지 않습니다. 이메일은 선택입니다."] },
+      { q: "구매하면 함께 받는 게 있나요?", a: ["네. 판매가 개시되면 구매 고객 전원에게 <b>네잎클로버 코팅카드 책갈피</b>를 무료로 증정합니다."] },
       { q: "사주에 물이 부족한 사람에게 꼭 필요한가요?", a: ["아닙니다. OHAENG OBJECTS는 운세나 효능을 보장하는 물건이 아니라, 부족하다고 느끼는 기운을 매일 눈으로 확인하는 오브제입니다."] },
       { q: "개인정보는 어떻게 처리하나요?", a: ["출시 알림 목적으로만 이메일 주소를 수집하고, 출시 안내 발송 후 90일 또는 삭제 요청 시까지 보관한 뒤 파기합니다. 동의를 거부할 수 있으며, 거부해도 페이지 열람에는 제한이 없습니다."] },
       { q: "사전 수요 {bepDemand}명은 어떻게 계산한 숫자인가요?", a: ["출시 목표가 22,900원에서 개당 원가 {unitCost}원(매입·국제운송·통관·완충포장·국내택배·수수료)을 빼면 개당 {margin}원입니다. 50개 사입 총원가 {stockCost}원을 회수하는 손익분기 판매량은 {bepUnits}개, 구매 의사 클릭의 30%가 실제 구매로 이어진다고 보면 사전 수요 {bepDemand}명입니다. 광고·파손·세금은 제외한 숫자입니다."] }
