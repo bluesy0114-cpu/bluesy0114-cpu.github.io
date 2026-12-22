@@ -1433,7 +1433,9 @@ var OM = (function () {
       prev.push(ev);
       localStorage.setItem(STORAGE_KEY, JSON.stringify(prev.slice(-300)));
     } catch (e) { /* file:// 등 저장 불가 환경 무시 */ }
-    if (gaReady && typeof window.gtag === 'function') window.gtag('event', name, merged);
+    // GA4 향상된 측정은 페이지 로드마다 page_view를 자동 전송하며 끌 수 없으므로,
+    // 수동 page_view는 GA로 중복 전송하지 않고 로컬 로그에만 남긴다.
+    if (gaReady && typeof window.gtag === 'function' && name !== 'page_view') window.gtag('event', name, merged);
     try { console.info('[OM event]', name, merged); } catch (e) {}
     return ev;
   }
